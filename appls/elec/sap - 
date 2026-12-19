@@ -1,0 +1,126 @@
+\documentclass[letterpaper,12pt]{article}
+
+\usepackage{latexsym} \usepackage[empty]{fullpage} \usepackage{titlesec}
+\usepackage{marvosym} \usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim} \usepackage{enumitem} \usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr} \usepackage[english]{babel} \usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy} \fancyhf{} \fancyfoot{}
+\renewcommand{\headrulewidth}{0pt} \renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in} \addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in} \addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom \raggedright \setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+\vspace{-4pt}\scshape\raggedright\large }{}{0em}{}[\color{black}\titlerule
+\vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+\item\small{ {#1 \vspace{-2pt}} } }
+
+\newcommand{\resumeSubheading}[4]{ \vspace{-2pt}\item
+\begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r} \textbf{#1} &
+\textit{\small #4} \\ \textit{\small#3} & \textit{\small #2} \\
+\end{tabular*}\vspace{-7pt} }
+
+\newcommand{\resumeProjectHeading}[2]{ \item
+\begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r} \small#1 & #2 \\
+\end{tabular*}\vspace{-7pt} }
+
+\renewcommand{\labelitemi}{\circ} \renewcommand\labelitemii{\circ}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+\textbf{\Huge \scshape Jodh Singh Nahal} \\ \vspace{1pt}
+\small 778-538-2351 |
+\href{mailto:nahal.jodhsingh@gmail.com}{\underline{nahal.jodhsingh@gmail.com}} |
+\href{https://www.linkedin.com/in/jodhsinghnahal/}{\underline{linkedin.com/in/jodhsinghnahal}} |
+\href{https://github.com/jodhsinghnahal}{\underline{github.com/jodhsinghnahal}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {University of British Columbia}{Vancouver, BC}
+    {Bachelor of Applied Science in Computer Engineering}{2022 -- 2027}
+    \resumeItemListStart
+      \resumeItem{\textbf{Awards:} UBC Presidential Scholars Award (\$60,000), BC Young Innovator Scholarship (\$4,500), BC Science Fair Provincial Scholarship (\$2,000), Dean's Honour List.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Languages}{: Python, C/C++, Shell Scripting (Bash), SQL, Java, JavaScript} \\
+    \textbf{Cloud & DevOps}{: Docker, Jenkins, Jira, CI/CD Pipelines, Git, MQTT, REST APIs, Linux} \\
+}}
+\end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Undergraduate Research Assistant}{May. 2026 -- Present}
+    {University of British Columbia --- Supervisor: Dr. Lutz Lampe}{Vancouver, BC}
+\resumeItemListStart
+      \resumeItem{Optimizing power extraction of piezoelectric energy harvesting interface circuits (SEH, SSHI, SECE) by simulating in LTspice and MATLAB Simulink.}
+      % \resumeItem{Analyzing hardware-software co-design constraints for underwater wireless power transfer systems.}
+    \resumeItemListEnd
+    
+  \resumeSubheading
+    {Embedded Software Engineering Co-op}{May 2024 -- Aug. 2025}
+    {Xantrex}{Burnaby, BC}
+\resumeItemListStart
+\resumeItem{Implemented a robust CI/CD pipeline using {Docker and Jenkins} for automated cross-compilation and deployment, reducing manual build overhead and deployment time by $5\times$.}
+      \resumeItem{Developed {Python-based simulation tools} to automate 100+ verification tests, ensuring system reliability by validating edge cases and communication faults before deployment.}
+      \resumeItem{Optimized system performance for a Raspberry Pi gateway, reducing CPU usage by 90\% through code profiling.}
+      \resumeItem{Managed incident troubleshooting for system-level faults on inverters/chargers, utilizing logic analyzers and debuggers to resolve critical hardware-software communication bottlenecks.}
+\resumeItemListEnd
+    
+  \resumeSubheading
+    {Embedded Systems \& Firmware Developer}{Sept. 2023 -- Present}
+    {UBC Rover}{Vancouver, BC}
+\resumeItemListStart
+\resumeItem{Overseeing system monitoring and real-time telemetry for a distributed control system; managing data flow across ESP32, STM32 and Arduino nodes.}
+      \resumeItem{Coordinating a team of 4 to develop automated diagnostic tools for robotic subsystems, improving the efficiency of post-deployment problem management.}
+            \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+    {\textbf{OnlyVim Linux Daemon} $|$ \emph{Python, D-Bus, RPC, Linux Automation}}{}
+    \resumeItemListStart
+      \resumeItem{Developed a background system service (daemon) for Linux to globally remap keyboard inputs; implemented inter-process communication using D-Bus and RPC to automate user-specific environment configurations.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{BlindVision (Full-Stack IoT)} $|$ \emph{Python, Flask, SQLite, OpenCV}}{}
+    \resumeItemListStart
+      \resumeItem{Developed a full-stack IoT web app providing real-time AI-powered audio descriptions for the visually impaired; Python Flask/SQLite backend, JavaScript/HTML/CSS frontend, deployed on PythonAnywhere.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\end{document}

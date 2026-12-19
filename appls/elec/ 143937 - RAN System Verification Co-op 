@@ -1,0 +1,154 @@
+% 1 page resume - Ericsson 5G RAN Verification Co-op
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.65in}
+\addtolength{\textheight}{1.3in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #4} \\
+      \textit{\small#3} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand{\labelitemi}{$\circ$}
+\renewcommand\labelitemii{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Jodh Singh Nahal} \\ \vspace{1pt}
+    \small 778-538-2351 $|$
+    \href{mailto:nahal.jodhsingh@gmail.com}{\underline{nahal.jodhsingh@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/jodhsinghnahal/}{\underline{linkedin.com/in/jodhsinghnahal}} $|$
+    \href{https://github.com/jodhsinghnahal}{\underline{github.com/jodhsinghnahal}}
+\end{center}
+
+\section{Education}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {University of British Columbia}{Expected May 2028}
+      {Bachelor of Applied Science in Computer Engineering}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Presidential Scholars Award (\$60,000), Dean's Honour List, available 4, 8 or 12 months, CGPA: 84.7\%.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+     \textbf{Languages}{: Python, C/C++, Bash, Java, SQL, MATLAB} \\
+     \textbf{Testing \& Tools}{: Hardware-in-the-Loop (HIL), Catch2, GitHub Actions CI, Jenkins, Docker, GDB, Jira, Confluence} \\
+     \textbf{Embedded}{: Linux, CAN/CAN-FD, UART, SPI, I2C, Bluetooth, STM32, ESP32, Logic Analyzers, Oscilloscopes}
+}}
+\end{itemize}
+
+\section{Experience}
+\resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Test / Embedded Development Co-op}{May 2024 -- Aug 2025}
+      {Xantrex}{Burnaby, BC}
+      \resumeItemListStart
+        \resumeItem{Developed Python Hardware-in-the-Loop (HIL) CAN and UART simulators to design, execute, and document 100+ automated verification tests covering functional correctness, edge cases, and stress conditions for embedded devices.}
+        \resumeItem{Performed system-level regression testing and root-cause analysis on embedded inverter and charger platforms; triaged and reported CAN/BLE communication defects in Jira with detailed reproduction steps and fix validation.}
+        \resumeItem{Developed Python scripts to autogenerate scalable C++ code from SQLite and Excel data, eliminating manual boilerplate and reducing defect risk across large firmware codebases.}
+        \resumeItem{Developed a multi-threaded C++ firmware architecture on Raspberry Pi gateways achieving a $7\times$ increase in device capacity and 90\% CPU reduction; profiled bottlenecks and validated through regression suites.}
+        \resumeItem{Reduced build times by $5\times$ implementing CI/CD cross-compilation pipelines with Docker, Jenkins, and CMake; authored Sphinx documentation and PlantUML architecture diagrams for release.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Embedded Systems Developer}{Sept 2023 -- Present}
+      {UBC Rover}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Automated firmware regression testing with GitHub Actions CI and Catch2 unit tests across a multi-MCU stack (ESP32, STM32, TI LaunchPad), improving defect detection coverage and release confidence.}
+        \resumeItem{Developed a 16-channel telemetry system on a TI C2000 using ePWM-triggered ADC interrupts, streaming real-time sensor data over UART; analyzed signal integrity and protocol timing using logic analyzers and oscilloscopes.}
+        \resumeItem{Drove migration of a 6-axis robotic arm from RTOS stepper control to a CAN-FD architecture with Moteus BLDC controllers, coordinating integration and interface verification across hardware and software subsystems.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Undergraduate Research Assistant}{May 2026 -- Present}
+      {University of British Columbia --- Supervisor: Dr. Lutz Lampe}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Modelling and optimizing piezoelectric energy harvesting circuits in MATLAB/Simulink and LTspice; performing trade-off analyses and verifying simulation results against theoretical models for battery-less IoT platforms.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{Autonomous Racing \& Traffic Sign Recognition (F1Tenth)} $|$ \emph{Python, ROS2, YOLOv8, LiDAR, Jetson Nano}}{}
+      \resumeItemListStart
+        \resumeItem{Architected a multi-node ROS2 perception and control stack integrating LiDAR, camera, and odometry on a Jetson Nano; fine-tuned a YOLOv8-nano model on a 1,500+ image dataset and integrated vision outputs with ROS nodes for context-aware speed modulation and emergency stops under strict latency constraints.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Adversarial Robustness Evaluation} $|$ \emph{PyTorch, VGG-16, CIFAR-10}}{}
+      \resumeItemListStart
+        \resumeItem{Implemented FGSM and PGD adversarial attack pipelines against a VGG-16 CNN; engineered a modular, configurable test framework to systematically measure Attack Success Rates and per-class accuracy degradation across perturbation levels.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Multimodal AI Messenger} $|$ \emph{Node.js, WebSocket, MongoDB, Gemini API}}{}
+      \resumeItemListStart
+        \resumeItem{Built a concurrent full-stack messaging platform with WebSockets for real-time communication; integrated Google Gemini API for multimodal tasks including image analysis and speech transcription.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\end{document}

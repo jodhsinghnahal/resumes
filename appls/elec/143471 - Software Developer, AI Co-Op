@@ -1,0 +1,161 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} 
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #4} \\
+      \textit{\small#3} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand{\labelitemi}{$\circ$}
+\renewcommand\labelitemii{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Jodh Singh Nahal} \\ \vspace{1pt}
+    \small 778-538-2351 $|$ \href{mailto:nahal.jodhsingh@gmail.com}{\underline{nahal.jodhsingh@gmail.com}} $|$ 
+    \href{https://www.linkedin.com/in/jodhsinghnahal/}{\underline{linkedin.com/in/jodhsinghnahal}} $|$
+    \href{https://github.com/jodhsinghnahal}{\underline{github.com/jodhsinghnahal}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of British Columbia}{Vancouver, BC}
+      {Bachelor of Applied Science in Computer Engineering}{2022 -- 2028}
+      \resumeItemListStart
+        \resumeItem{\textbf{Awards:} UBC Presidential Scholars Award (\$60,000), Dean’s Honour List.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: C/C++, Python, SQL, JavaScript, HTML/CSS, Lua. MATLAB \& Simulink} \\
+     \textbf{Software \& OS}{: Linux (Ubuntu/Debian), Multithreading, Concurrent Programming, OOP, RTOS, ROS} \\
+     \textbf{AI, Vision \& Video}{: OpenCV, YOLOv8, PyTorch, Gemini API, Digital Video/Audio processing pipelines} \\
+     \textbf{Networking \& Tools}{: IP Networking (TCP/IP), MQTT, WebSockets, Docker, Git, Jenkins, Jira, GDB, CMake}
+    }}
+ \end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Embedded Software Engineering Co-op}{May 2024 -- Aug 2025}
+      {Xantrex}{Burnaby, BC}
+      \resumeItemListStart
+        \resumeItem{Engineered a robust, multi-threaded, non-blocking \textbf{C++ firmware} application for a Linux gateway, leveraging \textbf{object-oriented patterns} to parse CAN data and publish structured IP messages via MQTT, replacing 60k lines of legacy Python.}
+        \resumeItem{Achieved \textbf{$7\times$ increase} in device capacity, \textbf{90\% reduction in CPU usage}, and $\sim$2\,s lower latency by migrating to the C++ architecture; leveraged code profiling to eliminate bottlenecks.}
+        \resumeItem {Developed Python scripts to autogenerate scalable C++ object oriented code from SQLite data, eliminating manual boilerplate coding.}
+        \resumeItem{Streamlined deployment of Linux packages by building a CI/CD pipeline with Docker, Jenkins, and CMake for automated cross-compilation, reducing build times by $5\times$.}
+        \resumeItem{Collaborated in an Agile/Scrum environment, utilizing Jira for feature tracking and managing 100+ verification tests using Python-based Hardware-in-the-Loop (HIL) automated test scripts.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Embedded \& Firmware Engineer}{Sept 2023 -- Present}
+      {UBC Rover}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Led a team of 3 engineers to develop a distributed embedded control system integrating ESP32 (FreeRTOS), STM32, Arduino, and TI LaunchPad MCUs over SPI/I2C, aggregating inputs from switches, buttons, potentiometers, encoders and joysticks with aggregated data streamed over UART.}
+        \resumeItem{Developed a real-time \textbf{computer vision pipeline} utilizing \textbf{OpenCV} and Python to dynamically modulate digital video camera framerates based on hardware sensor inputs.}
+        \resumeItem{Interfaced an Intel NUC onboard PC (Ubuntu Linux) and CAN-FD controllers to control a 6-axis robotic arm and bridge SocketCAN data to \textbf{ROS} for control and navigation.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart          
+      \resumeProjectHeading
+          {\textbf{BlindVision (AI Video Analytics)} $|$ \emph{Python, OpenCV, YOLOv8, Gemini API, WebSockets}}{}
+          \resumeItemListStart
+            \resumeItem{Built a high-performance, real-time \textbf{computer vision} and IoT application for the visually impaired to process \textbf{digital video and audio} feeds and provide contextual situational awareness.}
+            \resumeItem{Integrated \textbf{YOLOv8} and Google Gemini API to handle real-time multimodal \textbf{machine learning} tasks, processing visual telemetry and executing automated voice descriptions.}
+            \resumeItem{Engineered server-side concurrent network processing pipelines using WebSockets and JSON for streaming.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{OS161 Kernel Development} $|$ \emph{C, Linux, Multithreaded OS, Systems Programming}}{}
+          \resumeItemListStart
+            \resumeItem{Engineered a multithreaded operating system kernel, implementing \textbf{synchronization primitives} (blocking locks, condition variables) to manage concurrency, prevent race conditions, and ensure thread safety.}
+            \resumeItem{Developed kernel-level support for virtual memory, demand paging, and system calls (fork, execv, file I/O).}
+            \resumeItem{Debugged complex race conditions and memory management bottlenecks in a large-scale codebase using \textbf{GDB}.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Autonomous Traffic Sign Recognition} $|$ \emph{Python, YOLOv8, ROS, Linux, Computer Vision}}{}
+          \resumeItemListStart
+            \resumeItem{Trained and deployed a YOLOv8-nano \textbf{machine learning} model to execute real-time inference and recognize traffic signs on F1Tenth autonomous robotics hardware.}
+            \resumeItem{Curated a hybrid dataset of 1,500+ images and integrated vision output with Linux-based ROS nodes to reliably trigger context-aware driving behaviors such as adaptive speed control.}
+          \resumeItemListEnd
+          
+    \resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}

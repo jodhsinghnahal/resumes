@@ -1,0 +1,153 @@
+% 1 page tailored FPGA resume
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.65in}
+\addtolength{\evensidemargin}{-0.65in}
+\addtolength{\textwidth}{1.3in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.45in}
+
+\urlstyle{same}
+\raggedright
+\setlength{\tabcolsep}{0in}
+\pdfgentounicode=1
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\normalsize
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\newcommand{\resumeItem}[1]{
+  \item\small{{#1 \vspace{-2pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & \textit{\small #4} \\
+    \textit{\small #3} & \textit{\small #2} \\
+  \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand{\labelitemii}{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.12in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.18in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    {\Huge \scshape Jodh Singh Nahal} \\ \vspace{2pt}
+    \small
+    778-538-2351 $|$
+    \href{mailto:nahal.jodhsingh@gmail.com}{nahal.jodhsingh@gmail.com} $|$
+    \href{https://www.linkedin.com/in/jodhsinghnahal/}{linkedin.com/in/jodhsinghnahal} $|$
+    \href{https://github.com/jodhsinghnahal}{github.com/jodhsinghnahal}
+\end{center}
+
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+{University of British Columbia}{Expected May 2028}
+{Bachelor of Applied Science in Computer Engineering}{Vancouver, BC}
+\resumeItemListStart
+\resumeItem{UBC Presidential Scholars Award (\$60,000), Dean's Honour List, CGPA: 84.7\%, available for 4, 8 or 12 month co-op terms.}
+\resumeItem{Relevant Coursework: Computer Architecture, Digital Systems Design, Operating Systems, Data Structures \& Algorithms.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\small{
+\textbf{HDL \& FPGA:} SystemVerilog, RTL Design, FSM Design, Quartus, ModelSim, Timing Analysis, Testbenches \\
+\textbf{Programming:} C/C++, Python, Bash, ARM Assembly, MATLAB \\
+\textbf{Embedded Systems:} Linux/Unix, RTOS, Multi-threading, ROS2, SocketCAN \\
+\textbf{Hardware \& Tools:} DE1-SoC FPGA, STM32, ESP32, Raspberry Pi, Oscilloscopes, Logic Analyzers, JTAG, Git, Docker
+}
+
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{Software Test / Embedded Development Co-op}{May 2024 -- Aug 2025}
+{Xantrex}{Burnaby, BC}
+\resumeItemListStart
+\resumeItem{Developed an object-oriented, multi-threaded C++ firmware architecture on Linux-based Raspberry Pi gateways to parse real-time RV-C CAN traffic from STM32 devices, replacing a $\sim$60k-line Python implementation.}
+\resumeItem{Achieved a $7\times$ increase in supported device capacity, 90\% reduction in CPU usage, and $\sim$2\,s lower latency through architecture redesign and performance profiling.}
+\resumeItem{Built Hardware-in-the-Loop CAN/UART simulators to execute 100+ automated verification tests for embedded gateway systems and debug real-time communication faults.}
+\resumeItem{Performed system-level debugging using oscilloscopes, logic analyzers, PCAN tools, and BLE sniffers; documented issues and technical workflows across engineering teams.}
+\resumeItem{Reduced CI build times by $5\times$ by implementing Docker/Jenkins cross-compilation pipelines in Linux environments.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Embedded Systems Developer}{Sept 2023 -- Present}
+{UBC Rover}{Vancouver, BC}
+\resumeItemListStart
+\resumeItem{Led development of a distributed embedded control system integrating ESP32, STM32, Arduino, and TI LaunchPad MCUs over SPI/I2C/UART for robotic telemetry and control.}
+\resumeItem{Developed a 16-channel telemetry platform on a TI C2000 using interrupt-driven ADC acquisition and UART streaming with JTAG debugging in Code Composer Studio.}
+\resumeItem{Developed Zephyr RTOS firmware for a 6-axis robotic arm and supported migration toward a CAN-FD architecture for higher-bandwidth closed-loop control.}
+% \resumeItem{Automated firmware validation using GitHub Actions CI and Catch2 unit testing to improve regression coverage and reliability.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\textbf{ARC4 Hardware Decryption} $|$ \emph{SystemVerilog, FPGA, Quartus, ModelSim}}{}
+\resumeItemListStart
+\resumeItem{Designed a complete ARC4 stream cipher decryption engine in SystemVerilog implementing Key Scheduling (KSA) and Pseudo-Random Generation (PRGA) using hardware FSMs.}
+\resumeItem{Engineered an 8-core parallel FPGA architecture to accelerate brute-force key search and coordinated concurrent on-chip memory accesses.}
+\resumeItem{Developed RTL verification testbenches and validated timing/functionality through waveform analysis and simulation.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{Simple RISC Machine} $|$ \emph{Verilog, FPGA, Quartus, ModelSim}}{}
+\resumeItemListStart
+\resumeItem{Designed and verified a RISC CPU in Verilog comprising an ALU, register file, RAM, FSM-based controller, and reduced ARM-style instruction set.}
+\resumeItem{Validated synthesized designs on a DE1-SoC FPGA platform and debugged datapath/control timing issues using ModelSim simulations.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{Graphics Rendering \& VGA Display} $|$ \emph{SystemVerilog, FPGA, VGA Adapter}}{}
+\resumeItemListStart
+\resumeItem{Implemented graphics rendering pipelines and Bresenham circle-drawing algorithms in SystemVerilog for VGA output on a DE1-SoC FPGA.}
+\resumeItem{Designed RTL datapaths for single-cycle-per-pixel rendering and debugged timing/logic issues using signal-level simulation.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{Baccarat Digital Game Engine} $|$ \emph{SystemVerilog, FPGA, Quartus, ModelSim}}{}
+\resumeItemListStart
+\resumeItem{Designed an FPGA-based Baccarat game engine using FSM-controlled datapaths for card handling, scoring, and game-state transitions.}
+\resumeItem{Developed modular RTL and verification testbenches for RTL and post-synthesis simulation.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\end{document}

@@ -1,0 +1,150 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} 
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #4} \\
+      \textit{\small#3} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand{\labelitemi}{$\circ$}
+\renewcommand\labelitemii{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Jodh Singh Nahal} \\ \vspace{1pt}
+    \small 778-538-2351 $|$ \href{mailto:nahal.jodhsingh@gmail.com}{\underline{nahal.jodhsingh@gmail.com}} $|$ 
+    \href{https://www.linkedin.com/in/jodhsinghnahal/}{\underline{linkedin.com/in/jodhsinghnahal}} $|$ 
+    \href{https://github.com/jodhsinghnahal}{\underline{github.com/jodhsinghnahal}}
+\end{center}
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of British Columbia}{Vancouver, BC}
+      {Bachelor of Applied Science in Computer Engineering}{Expected May 2028}
+      \resumeItemListStart
+        \resumeItem{Third-year student; Cumulative GPA: 84.7\%.}
+        \resumeItem{UBC Presidential Scholars Award (\$60,000), Dean's Honour List.}
+        % \resumeItem{Relevant Coursework: Digital Systems Design, Circuit Analysis, Real-time Systems, Microcomputers.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Hardware \& Systems}{: Embedded Systems, Firmware, RTOS, PCB Design, Digital Logic, Microcontrollers} \\
+     \textbf{Programming}{: C, C++, Python, SystemVerilog, Bash, ARM Assembly, SQL, MATLAB} \\
+     \textbf{Lab Equipment}{: Oscilloscopes, Logic Analyzers, Multimeters, Protocol Analyzers, Spectrum Analyzers} \\
+     \textbf{Tools \& Software}{: KiCad, Altium, LTspice, Simulink, Git, Docker, Jenkins, Jira, ROS2, YOLOv8} \\
+     \textbf{Protocols}{: CAN-FD, SPI, I2C, UART, TCP/IP, Ethernet, SocketCAN}
+    }}
+ \end{itemize}
+
+\section{Professional Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Test/Embedded Development Co-op}{May 2024 -- Aug 2025}
+      {Xantrex}{Burnaby, BC}
+      \resumeItemListStart
+        \resumeItem{Contributed to real-world clean energy projects by developing HIL simulators for industrial-grade IoT gateways, ensuring 100\% test coverage for mission-critical power conversion systems.}
+        \resumeItem{Collaborated with cross-functional teams (HW/FW/SW) to root-cause electrical failures using oscilloscopes and logic analyzers, delivering quality results under tight release cycles.}
+        \resumeItem{Applied classroom knowledge of circuit theory and embedded C to optimize firmware performance, achieving a 90\% reduction in CPU usage and improving overall system reliability.}
+        \resumeItem{Authored detailed technical reports and engineering documentation for global customers, maintaining uncompromising integrity and commitment to corporate quality standards.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Undergraduate Research Assistant}{May 2026 -- Present}
+      {University of British Columbia --- Supervisor: Dr. Lutz Lampe}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Doing research on battery-less platforms for the Internet of Underwater Things (IoUT), developing energy harvesting interface circuits to promote sustainable low-carbon technologies.}
+        \resumeItem{Simulating complex piezoelectric circuits in LTspice and Simulink to validate power extraction efficiency, directly applying advanced Engineering Physics and Electrical Engineering principles.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Embedded Systems Developer}{Sept 2023 -- Present}
+      {UBC Rover Team}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Coordinated a team of 10+ student engineers to develop a distributed control system for a 6-axis robotic arm, ensuring smooth operations and cross-functional communication between software and mechanical leads.}
+        \resumeItem{Took ownership of the migration to CAN-FD architecture, implementing fail-safe protocols and real-time telemetry streaming for high-stakes competition environments.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Projects \& Volunteerism}
+    \resumeSubHeadingListStart          
+      \resumeProjectHeading
+          {\textbf{BlindVision Full-Stack AI Platform} $|$ \emph{Python, YOLOv8, Gemini API}}{}
+          \resumeItemListStart
+            \resumeItem{Developed an innovative assistive technology for the visually impaired, integrating multimodal AI with IoT to interpret surroundings in real-time, showcasing disruptor-level thought leadership.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{ARC4 Hardware Decryption Engine} $|$ \emph{SystemVerilog, FPGA}}{}
+          \resumeItemListStart
+            \resumeItem{Designed and verified an 8-core parallel stream cipher cracker on a DE1-SoC FPGA, demonstrating expertise in high-performance digital hardware and complex problem-solving.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{OnlyVim Linux Daemon} $|$ \emph{Lua, Python, Automation}}{}
+          \resumeItemListStart
+            \resumeItem{Created a custom Linux daemon to integrate Neovim's modal editing capabilities system-wide, improving professional productivity through creative software-hardware integration.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+\end{document}

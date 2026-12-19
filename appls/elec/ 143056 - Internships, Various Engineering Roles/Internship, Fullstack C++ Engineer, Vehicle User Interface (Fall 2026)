@@ -1,0 +1,157 @@
+% Tailored resume for Tesla - Infotainment Applications Software Engineering Intern (Fall 2026)
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #4} \\
+      \textit{\small#3} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand{\labelitemi}{$\circ$}
+\renewcommand\labelitemii{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Jodh Singh Nahal} \\ \vspace{1pt}
+    \small 778-538-2351 $|$
+    \href{mailto:nahal.jodhsingh@gmail.com}{\underline{nahal.jodhsingh@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/jodhsinghnahal/}{\underline{linkedin.com/in/jodhsinghnahal}} $|$
+    \href{https://github.com/jodhsinghnahal}{\underline{github.com/jodhsinghnahal}}
+\end{center}
+
+\section{Education}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {University of British Columbia}{Expected May 2028}
+      {Bachelor of Applied Science in Computer Engineering}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Presidential Scholars Award (\$60,000), Dean's Honour List, available 4 or 8 months, CGPA: 84.7\%.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+     \textbf{Languages}{: C/C++, Python, JavaScript, HTML/CSS, Bash, SQL, Lua} \\
+     \textbf{Frameworks \& Tools}{: Linux, Node.js, WebSocket, MongoDB, ROS2, OpenCV, Git, Docker, Jenkins, GDB} \\
+     \textbf{Platforms}{: Raspberry Pi, STM32, ESP32, Jetson Nano, Teensy}
+}}
+\end{itemize}
+
+\section{Experience}
+\resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Test / Embedded Development Co-op}{May 2024 -- Aug 2025}
+      {Xantrex}{Burnaby, BC}
+      \resumeItemListStart
+        \resumeItem{Designed and implemented a multi-threaded, object-oriented C++ firmware architecture on Linux, replacing a $\sim$60k-line Python codebase.}
+        \resumeItem{Achieved $7\times$ increase in device capacity and 90\% CPU usage reduction versus the prior implementation; used profiling to identify and eliminate bottlenecks in the multi-threaded runtime.}
+        \resumeItem{Developed Python scripts to autogenerate scalable C++ class hierarchies from SQLite and Excel data, eliminating manual boilerplate.}
+        \resumeItem{Reduced build times by $5\times$ by implementing CI/CD cross-compilation pipelines using Docker, Jenkins, and CMake.}
+        \resumeItem{Created detailed technical documentation using PlantUML and Sphinx; presented architecture and field release to the team and Product Managers.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Embedded Systems Developer}{Sept 2023 -- Present}
+      {UBC Rover}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Developed a ROS2--Arduino pipeline using rosserial, OpenCV, and Python nodes to dynamically modulate USB camera framerates from potentiometer inputs, delivering a real-time camera control interface.}
+        \resumeItem{Interfaced an Intel NUC onboard computer with SocketCAN to bridge CAN-FD telemetry into ROS2, enabling structured visualization and high-level command arbitration over the full software stack.}
+        \resumeItem{Led a team of 3 engineers to develop a distributed embedded control system aggregating inputs from switches, encoders, potentiometers, and joysticks with data streamed over UART to the onboard computer.}
+        \resumeItem{Automated firmware validation using GitHub Actions CI and Catch2 unit testing to improve regression coverage and software reliability across multiple MCU targets.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+
+    % \resumeProjectHeading
+    %   {\textbf{Multimodal AI Messenger} $|$ \emph{Node.js, Express, WebSocket, MongoDB, Gemini API}}{}
+    %   \resumeItemListStart
+    %     \resumeItem{Built and shipped a concurrent full-stack messaging platform with WebSockets for real-time bidirectional communication; integrated Google Gemini API for multimodal tasks including image analysis and speech transcription.}
+    %     \resumeItem{Engineered a multi-turn AI context pipeline, SHA-256 salt-based authentication, and a responsive media-upload frontend — a complete customer-facing application delivered end-to-end.}
+    %   \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{BlindVision} $|$ \emph{Flask, YOLOv8, OpenCV, Gemini API, JavaScript, HTML/CSS}}{}
+      \resumeItemListStart
+        \resumeItem{Built and deployed a full-stack IoT web application providing real-time AI-powered audio descriptions for visually impaired users; Python Flask/SQLite backend with a JavaScript/HTML/CSS frontend hosted on PythonAnywhere.}
+        \resumeItem{Integrated YOLOv8 object detection and Gemini API to generate context-aware audio descriptions, combining computer vision and language models into a unified consumer-facing experience.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{OS161 Kernel Development} $|$ \emph{C, GDB, MIPS, Operating Systems}}{}
+      \resumeItemListStart
+        \resumeItem{Implemented virtual memory (TLB fault handling, demand paging, process isolation) and core system calls (fork, execv, file I/O) in a C-based OS kernel.}
+        \resumeItem{Debugged concurrency and memory issues using GDB across a large C codebase.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Autonomous Racing (F1Tenth)} $|$ \emph{Python, ROS2, YOLOv8, OpenCV, Jetson Nano}}{}
+      \resumeItemListStart
+        \resumeItem{Architected a multi-node ROS2 stack integrating LiDAR, odometry, and camera inputs; integrated vision output with ROS nodes to trigger context-aware driving behaviors including U-turn, stopping, and speed modulation.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\end{document}

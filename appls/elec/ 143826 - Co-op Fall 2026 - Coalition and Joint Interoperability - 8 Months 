@@ -1,0 +1,154 @@
+% 1 page resume - GDMS-Canada Systems Integration & Verification Co-op
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.65in}
+\addtolength{\textheight}{1.3in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #4} \\
+      \textit{\small#3} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand{\labelitemi}{$\circ$}
+\renewcommand\labelitemii{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Jodh Singh Nahal} \\ \vspace{1pt}
+    \small 778-538-2351 $|$
+    \href{mailto:nahal.jodhsingh@gmail.com}{\underline{nahal.jodhsingh@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/jodhsinghnahal/}{\underline{linkedin.com/in/jodhsinghnahal}} $|$
+    \href{https://github.com/jodhsinghnahal}{\underline{github.com/jodhsinghnahal}}
+\end{center}
+
+\section{Education}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {University of British Columbia}{Expected May 2028}
+      {Bachelor of Applied Science in Computer Engineering}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Presidential Scholars Award (\$60,000), Dean's Honour List, available 4, 8 or 12 months, CGPA: 84.7\%.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+     \textbf{Languages}{: C/C++, Python, SQL, MATLAB, JavaScript} \\
+     \textbf{Testing \& Integration}{: Hardware-in-the-Loop (HIL), GitHub Actions CI, GDB, CAN, UART, Logic Analyzers} \\
+     \textbf{Tools}{: Linux, Git, Docker, Jenkins, Jira, Confluence, MATLAB \& Simulink}
+}}
+\end{itemize}
+
+\section{Experience}
+\resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Test / Embedded Development Co-op}{May 2024 -- Aug 2025}
+      {Xantrex}{Burnaby, BC}
+      \resumeItemListStart
+        \resumeItem{Designed and executed 100+ Hardware-in-the-Loop (HIL) verification tests using Python CAN and UART simulators, validating real-time firmware against edge cases, stress conditions, and system integration requirements.}
+        \resumeItem{Performed system-level regression testing and defect investigation on embedded inverter and charger platforms; tracked and reported issues in Jira and Confluence with detailed reproduction steps and root-cause analysis.}
+        \resumeItem{Developed an object-oriented, multi-threaded C++ firmware architecture on Raspberry Pi gateways, achieving a $7\times$ increase in device capacity, 90\% CPU reduction, and $\sim$2\,s lower latency over the legacy implementation.}
+        \resumeItem{Developed Python scripts to autogenerate C++ code from SQLite and Excel data sources, reducing manual effort and defect risk in large, repetitive codebases.}
+        \resumeItem{Reduced build times by $5\times$ by implementing CI/CD cross-compilation pipelines using Docker, Jenkins, and CMake; produced Sphinx documentation and PlantUML architecture diagrams for field releases.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Embedded Systems Developer}{Sept 2023 -- Present}
+      {UBC Rover}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Led a team of 3 engineers to design, integrate, and validate a distributed embedded control system across ESP32 (FreeRTOS), STM32, Arduino, and TI LaunchPad MCUs communicating over SPI, I2C, and UART.}
+        \resumeItem{Automated firmware regression testing using GitHub Actions CI and Catch2 unit tests, improving verification coverage and enabling early defect detection across the embedded software stack.}
+        \resumeItem{Developed Zephyr RTOS firmware on a Teensy 4.1 for a 6-axis robotic arm and drove migration to a CAN-FD architecture, coordinating interface definitions and integration across hardware and software subsystems.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Undergraduate Research Assistant}{May 2026 -- Present}
+      {University of British Columbia --- Supervisor: Dr. Lutz Lampe}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Performing analytical trade-off studies across piezoelectric energy harvesting circuit topologies in MATLAB/Simulink and LTspice, verifying simulation results against theoretical mathematical models.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{OS161 Kernel Development} $|$ \emph{C, GDB, MIPS, Operating Systems}}{}
+      \resumeItemListStart
+        \resumeItem{Implemented thread synchronization primitives (locks, condition variables), system calls (fork, execv, file I/O), and virtual memory subsystems (TLB fault handling, demand paging) in a teaching OS kernel; debugged concurrency and memory issues using GDB in a large-scale C codebase.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Adversarial Robustness Evaluation} $|$ \emph{PyTorch, CNN, CIFAR-10}}{}
+      \resumeItemListStart
+        \resumeItem{Implemented FGSM and PGD adversarial attack pipelines to evaluate VGG-16 model robustness; engineered a modular test framework with configurable hyperparameters to systematically analyze Attack Success Rates and per-class accuracy under varying perturbation levels.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Autonomous Racing (F1Tenth)} $|$ \emph{Python, ROS2, YOLOv8, LiDAR, Jetson Nano}}{}
+      \resumeItemListStart
+        \resumeItem{Architected a multi-node ROS2 stack with LiDAR/camera sensor fusion and real-time command arbitration; integrated AEB and adaptive speed control, and deployed a fine-tuned YOLOv8-nano model for traffic sign recognition on embedded hardware.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\end{document}

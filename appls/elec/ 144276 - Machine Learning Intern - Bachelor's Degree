@@ -1,0 +1,163 @@
+% Tailored resume for Marvell - Student AI Engineer, Machine Learning Co-op (2026)
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #4} \\
+      \textit{\small#3} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand{\labelitemi}{$\circ$}
+\renewcommand\labelitemii{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Jodh Singh Nahal} \\ \vspace{1pt}
+    \small 778-538-2351 $|$
+    \href{mailto:nahal.jodhsingh@gmail.com}{\underline{nahal.jodhsingh@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/jodhsinghnahal/}{\underline{linkedin.com/in/jodhsinghnahal}} $|$
+    \href{https://github.com/jodhsinghnahal}{\underline{github.com/jodhsinghnahal}}
+\end{center}
+
+\section{Education}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {University of British Columbia}{Expected May 2028}
+      {Bachelor of Applied Science in Computer Engineering}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Presidential Scholars Award (\$60,000), Dean's Honour List, available 4 or 8 months, CGPA: 84.7\%.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+     \textbf{Languages}{: Python, C/C++, Bash, MATLAB, SQL, ARM Assembly} \\
+     \textbf{ML}{: PyTorch, NumPy, MuJoCo, dm\_control, OpenCV, YOLOv8} \\
+     \textbf{Hardware \& Architecture}{: FPGA (DE1-SoC), SystemVerilog, ARM, Linux/Unix, multi-threading} \\
+     \textbf{Tools}{: Git, Docker, GDB, Jupyter, Jira, Jenkins}
+}}
+\end{itemize}
+
+\section{Experience}
+\resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Test / Embedded Development Co-op}{May 2024 -- Aug 2025}
+      {Xantrex}{Burnaby, BC}
+      \resumeItemListStart
+        \resumeItem{Designed and implemented a multi-threaded, non-blocking C++ firmware architecture on Linux, achieving $7\times$ increase in device capacity and 90\% CPU reduction; applied code profiling to eliminate concurrency bottlenecks.}
+        \resumeItem{Developed Python scripts to autogenerate scalable C++ class hierarchies from SQLite and Excel data, automating code delivery across firmware modules.}
+        \resumeItem{Developed Python HIL CAN and UART simulators to automate 100+ hardware verification tests, validating edge cases and real-time performance under stress conditions.}
+        \resumeItem{Reduced build times by $5\times$ by implementing CI/CD cross-compilation pipelines using Docker, Jenkins, and CMake on Linux/Unix environments.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Undergraduate Research Assistant}{May 2026 -- Present}
+      {University of British Columbia --- Supervisor: Dr. Lutz Lampe}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Simulating and analyzing piezoelectric energy harvesting interface circuits (SEH, SSHI, SECE) in LTspice and Simulink/Simscape; verifying simulated waveforms against theoretical mathematical models.}
+        \resumeItem{Designing embedded power-management hardware in KiCad integrating AC--DC rectifiers and boost converters for battery-less autonomous sensor platforms.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Embedded Systems Developer}{Sept 2023 -- Present}
+      {UBC Rover}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Developed a ROS2--OpenCV Python pipeline to perform real-time camera control and computer vision processing on a Jetson Nano, streaming sensor data across distributed nodes.}
+        \resumeItem{Designed a distributed FreeRTOS/Zephyr RTOS control system across ESP32, STM32, and Teensy MCUs; interfaced an Intel NUC with SocketCAN to bridge CAN-FD telemetry into a ROS2 stack.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{Behaviour Cloning for Robotic Control} $|$ \emph{PyTorch, MuJoCo, dm\_control, NumPy}}{}
+      \resumeItemListStart
+        \resumeItem{Designed a 2-layer fully connected DNN in PyTorch to map robotic state observations (joint positions, velocities) to joint torque predictions for a simulated Reacher task.}
+        \resumeItem{Engineered a custom distance-weighted loss function to improve reaching precision; built an end-to-end data pipeline with PyGame to collect, filter, and structure human-guided interaction datasets for supervised training.}
+      \resumeItemListEnd
+
+    % \resumeProjectHeading
+    %   {\textbf{Adversarial Robustness Evaluation} $|$ \emph{PyTorch, VGG-16, CNN, CIFAR-10}}{}
+    %   \resumeItemListStart
+    %     \resumeItem{Trained a VGG-16 CNN on CIFAR-10 and implemented FGSM and PGD adversarial attack pipelines in PyTorch to systematically evaluate model robustness under controlled perturbation levels.}
+    %     \resumeItem{Engineered a modular attack framework with configurable hyperparameters to analyze the relationship between perturbation magnitude and Attack Success Rate (ASR); authored tools to visualize adversarial noise and per-class accuracy degradation across decision boundaries.}
+    %   \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Autonomous Racing (F1Tenth)} $|$ \emph{Python, ROS2, YOLOv8, OpenCV, Jetson Nano}}{}
+      \resumeItemListStart
+        \resumeItem{Deployed a YOLOv8-nano model via transfer learning on embedded racing hardware, curating a 1,500+ image dataset; fine-tuned confidence thresholds and inference parameters to meet strict real-time latency requirements.}
+        \resumeItem{Integrated vision output with ROS2 nodes to trigger context-aware driving behaviors; architected multi-modal sensor fusion across LiDAR, odometry, and camera inputs for high-speed autonomous navigation.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{ARC4 Hardware Decryption} $|$ \emph{SystemVerilog, FPGA, Quartus, ModelSim}}{}
+      \resumeItemListStart
+        \resumeItem{Designed a parallelized ARC4 stream cipher engine with 8 decryption cores in SystemVerilog on a DE1-SoC FPGA, coordinating parallel on-chip memory accesses to accelerate brute-force key search.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\end{document}

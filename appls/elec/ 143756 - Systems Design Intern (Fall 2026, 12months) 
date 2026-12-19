@@ -1,0 +1,157 @@
+% 1 page resume tailored for Hitachi Rail - Systems Design Intern
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #4} \\
+      \textit{\small#3} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand{\labelitemi}{$\circ$}
+\renewcommand\labelitemii{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Jodh Singh Nahal} \\ \vspace{1pt}
+    \small 778-538-2351 $|$
+    \href{mailto:nahal.jodhsingh@gmail.com}{\underline{nahal.jodhsingh@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/jodhsinghnahal/}{\underline{linkedin.com/in/jodhsinghnahal}} $|$
+    \href{https://github.com/jodhsinghnahal}{\underline{github.com/jodhsinghnahal}}
+\end{center}
+
+\section{Education}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {University of British Columbia}{Expected May 2028}
+      {Bachelor of Applied Science in Computer Engineering}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{UBC Presidential Scholars Award (\$60,000), Dean's Honour List, CGPA: 84.7\%.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+     \textbf{Languages}{: C/C++, Python, SQL, SystemVerilog, MATLAB, JavaScript, Bash, ARM Assembly} \\
+     \textbf{Modeling \& Simulation}{: Simulink/Simscape, LTspice, Hardware-in-the-Loop (HIL), MuJoCo, Waveform Analysis} \\
+     \textbf{Embedded \& Systems}{: Zephyr RTOS, FreeRTOS, ROS/ROS2, Linux, SocketCAN, Mutli-threading, IPC} \\
+     \textbf{Hardware \& Protocols}{: CAN/CAN-FD, UART, SPI, I2C, Logic Analyzers, Oscilloscopes, FPGA (DE1-SoC)} \\
+     \textbf{Tools \& AI}{: Visual Studio, GitHub Copilot, Git, Docker, Jenkins, Jira, Confluence, GDB}
+}}
+\end{itemize}
+
+\section{Experience}
+\resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Test / Embedded Development Co-op}{May 2024 -- Aug 2025}
+      {Xantrex}{Burnaby, BC}
+      \resumeItemListStart
+        \resumeItem{Developed a specification-driven, multi-threaded C++ firmware architecture on Linux gateways to parse CAN frames, replacing a 60k-line Python implementation to achieve $7\times$ capacity and reduce latency by $\sim$2\,s.}
+        \resumeItem{Engineered Python tooling to autogenerate scalable C++ code directly from SQLite and Excel databases, streamlining the delivery of application data mapping to software groups.}
+        \resumeItem{Designed and implemented Hardware-in-the-Loop (HIL) CAN and UART simulators to execute 100+ verification tests, validating system performance, stress-testing edge cases, and simulating real-world operational conflicts.}
+        \resumeItem{Interfaced actively with cross-functional software and test groups to perform system-level regression testing and resolve in-house and field test communication faults using oscilloscopes and logic analyzers.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Undergraduate Research Assistant}{May 2026 -- Present}
+      {University of British Columbia --- Supervisor: Dr. Lutz Lampe}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Performed system analysis and simulation of piezoelectric energy harvesting interface circuits utilizing Simulink/Simscape and LTspice to evaluate performance metrics under varying constraints.}
+        \resumeItem{Verified simulated voltage waveforms against theoretical mathematical models to optimize system performance and ensure accurate replication of physical and dynamic characteristics.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Embedded Systems Developer}{Sept 2023 -- Present}
+      {UBC Rover}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Developed Zephyr RTOS firmware on a Teensy 4.1 for closed-loop torque control of a 6-axis robotic arm via CAN-FD, applying mechanical and dynamic motion analysis to define safe actuator limits and improve system bandwidth.}
+        \resumeItem{Led a team of 3 engineers to build a distributed telemetry system on a TI C2000 MCU, utilizing ePWM-triggered ADCs to aggregate peripheral inputs and stream high-frequency data over UART for system monitoring.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+
+  \resumeProjectHeading
+    {\textbf{Autonomous Traffic Sign Recognition \& Motion Control} $|$ \emph{Python, ROS, OpenCV, YOLOv8}}{}
+    \resumeItemListStart
+      \resumeItem{Deployed a YOLOv8-nano computer vision model integrated with ROS nodes to dynamically analyze changing environments and trigger context-aware mechanical responses on a physical vehicle platform.}
+      \resumeItem{Engineered safety-critical control logic to initiate emergency braking and modulate vehicle speed based on real-time visual analysis, simulating principles analogous to safe train separation and headway management.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{Behaviour Cloning for Dynamic Control Simulation} $|$ \emph{PyTorch, MuJoCo, NumPy, Python}}{}
+    \resumeItemListStart
+      \resumeItem{Designed a Neural Network in PyTorch to map robotic state observations to joint torque predictions, conducting motion modeling and performance evaluation in the dm\_control physics simulation environment.}
+      \resumeItem{Developed an end-to-end Machine Learning pipeline utilizing Visual Studio and AI programming assistants to gather interaction data, optimize custom distance-weighted loss functions, and improve reaching precision.}
+    \resumeItemListEnd
+    
+  \resumeProjectHeading
+    {\textbf{Multimodal AI Messenger System} $|$ \emph{Node.js, WebSockets, MongoDB, Google Gemini API}}{}
+    \resumeItemListStart
+      \resumeItem{Built a concurrent, full-stack messaging platform featuring real-time state updates using WebSockets, and successfully integrated LLMs (Gemini API) to automate image analysis and text processing tasks.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\end{document}

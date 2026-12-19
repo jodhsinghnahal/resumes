@@ -1,0 +1,157 @@
+% Tailored resume for Nokia - IP Routing Hardware Group Co-op (2026)
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #4} \\
+      \textit{\small#3} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand{\labelitemi}{$\circ$}
+\renewcommand\labelitemii{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Jodh Singh Nahal} \\ \vspace{1pt}
+    \small 778-538-2351 $|$
+    \href{mailto:nahal.jodhsingh@gmail.com}{\underline{nahal.jodhsingh@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/jodhsinghnahal/}{\underline{linkedin.com/in/jodhsinghnahal}} $|$
+    \href{https://github.com/jodhsinghnahal}{\underline{github.com/jodhsinghnahal}}
+\end{center}
+
+\section{Education}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {University of British Columbia}{Expected May 2028}
+      {Bachelor of Applied Science in Computer Engineering}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Presidential Scholars Award (\$60,000), Dean's Honour List, available 4 or 8 months, CGPA: 84.7\%.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+     \textbf{Languages \& Scripting}{: Python, Bash, C/C++, SQL, MATLAB, ARM Assembly} \\
+     \textbf{Test \& Lab Equipment}{: Oscilloscopes, logic analyzers, multimeters, power supplies, electronic loads, PCAN-USB} \\
+     \textbf{Hardware \& Protocols}{: CAN, UART, SPI, I2C, JTAG, TCP/IP, MQTT, SocketCAN, STM32, ESP32, Raspberry Pi} \\
+     \textbf{Tools}{: Git, Docker, Jenkins, CMake, GDB, Jira, Confluence, LTspice, KiCad}
+}}
+\end{itemize}
+
+\section{Experience}
+\resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Test / Embedded Development Co-op}{May 2024 -- Aug 2025}
+      {Xantrex}{Burnaby, BC}
+      \resumeItemListStart
+        \resumeItem{Developed Python HIL CAN and UART automation scripts to control embedded test equipment and execute 100+ hardware verification tests, capturing real-time firmware behavior under edge-case and stress conditions.}
+        \resumeItem{Performed system-level integration testing on embedded inverter, charger, and battery platforms; troubleshot CAN and BLE communication faults using oscilloscopes, logic analyzers, multimeters, and PCAN-USB adapters.}
+        \resumeItem{Reproduced and reported hardware and firmware defects via Jira with detailed configuration, reproduction steps, and root cause descriptions to accelerate developer diagnosis and resolution.}
+        \resumeItem{Designed and implemented a multi-threaded C++ service on Linux to parse CAN frames from STM32 peripherals and publish messages over MQTT, achieving $7\times$ device capacity increase and 90\% CPU reduction over Python.}
+        \resumeItem{Reduced build times by $5\times$ by implementing CI/CD cross-compilation pipelines using Docker, Jenkins, and CMake; created system documentation using PlantUML and Sphinx.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Embedded Systems Developer}{Sept 2023 -- Present}
+      {UBC Rover}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Led a team of 3 engineers to develop a distributed FreeRTOS control system on ESP32 and STM32 MCUs, coordinating concurrent peripheral access over SPI/I2C without data races.}
+        \resumeItem{Developed firmware on a TI C2000 configuring ePWM-triggered ADC interrupts for a 16-channel telemetry system streaming sensor data over SCI/UART; debugged hardware integration using JTAG in Code Composer Studio.}
+        \resumeItem{Developed Zephyr RTOS firmware on a Teensy 4.1 for a 6-axis robotic arm; led migration to a CAN-FD architecture with an Intel NUC interfacing SocketCAN to bridge peripheral data into ROS2.}
+        \resumeItem{Automated firmware regression testing using GitHub Actions CI and Catch2 unit tests; conducted code reviews to enforce correctness across MCU targets.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Undergraduate Research Assistant}{May 2026 -- Present}
+      {University of British Columbia --- Supervisor: Dr. Lutz Lampe}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Simulating piezoelectric energy harvesting interface circuits in Simulink/Simscape and LTspice to optimize power extraction; designing power management hardware in KiCad.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{ARC4 Hardware Decryption} $|$ \emph{SystemVerilog, FPGA, Quartus, ModelSim}}{}
+      \resumeItemListStart
+        \resumeItem{Designed a parallelized 8-core ARC4 stream cipher engine in SystemVerilog on a DE1-SoC FPGA; engineered parallel on-chip memory access coordination to maximize throughput and minimize latency.}
+        \resumeItem{Developed verification testbenches using waveform analysis and \texttt{.memh} memory initialization to validate RTL timing behavior and functional correctness across all pipeline stages.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Simple RISC Machine} $|$ \emph{Verilog, FPGA, DE1-SoC, Quartus, ModelSim}}{}
+      \resumeItemListStart
+        \resumeItem{Designed and verified a RISC CPU in Verilog comprising an ALU, register file, RAM, program counter, and FSM-based control unit executing a reduced ARM instruction set; validated design on a DE1-SoC FPGA.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{OS161 Kernel Development} $|$ \emph{C, GDB, MIPS, Operating Systems}}{}
+      \resumeItemListStart
+        \resumeItem{Implemented virtual memory subsystems (TLB fault handling, demand paging, process isolation) and core system calls (fork, execv, file I/O) in a C-based OS kernel.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\end{document}

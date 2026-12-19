@@ -1,0 +1,168 @@
+% Tailored resume for Avalon Holographics Software Co-op
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #4} \\
+      \textit{\small#3} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand{\labelitemi}{$\circ$}
+\renewcommand\labelitemii{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Jodh Singh Nahal} \\ \vspace{1pt}
+    \small 778-538-2351 $|$
+    \href{mailto:nahal.jodhsingh@gmail.com}{\underline{nahal.jodhsingh@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/jodhsinghnahal/}{\underline{linkedin.com/in/jodhsinghnahal}} $|$
+    \href{https://github.com/jodhsinghnahal}{\underline{github.com/jodhsinghnahal}}
+\end{center}
+
+\section{Education}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {University of British Columbia}{Expected May 2028}
+      {Bachelor of Applied Science in Computer Engineering}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Presidential Scholars Award (\$60,000), Dean's Honour List, available 4, 8 or 12 months, CGPA: 84.7\%.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+     \textbf{Languages}{: C/C++, Python, SystemVerilog, ARM Assembly, MATLAB, SQL, JavaScript} \\
+     \textbf{Systems \& Performance}{: Linux, Multi-threading, GDB, Docker, Jenkins, Git, Jira, CMake} \\
+     \textbf{Graphics \& Rendering}{: VGA/FPGA rendering pipelines, Bresenham algorithms, RTL datapath design}
+}}
+\end{itemize}
+
+\section{Experience}
+\resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Test / Embedded Development Co-op}{May 2024 -- Aug 2025}
+      {Xantrex}{Burnaby, BC}
+      \resumeItemListStart
+        \resumeItem{Developed an object-oriented, multi-threaded C++ firmware architecture on Linux-based gateways, replacing a $\sim$60k-line Python implementation; achieved a $7\times$ increase in device capacity, 90\% CPU reduction, and $\sim$2\,s lower latency through code profiling and bottleneck elimination.}
+        \resumeItem{Extended firmware support to include NMEA 2000 and a proprietary UART battery communication protocol.}
+        \resumeItem{Developed Python Hardware-in-the-Loop (HIL) simulators to execute 100+ verification tests for real-time firmware, validating edge cases and stress-testing performance across communication protocols.}
+        \resumeItem{Reduced build times by $5\times$ by implementing CI/CD cross-compilation pipelines using Docker, Jenkins, and CMake; authored Sphinx/PlantUML documentation and participated in design and code reviews.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Embedded Systems Developer}{Sept 2023 -- Present}
+      {UBC Rover}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Led a team of 3 engineers to develop a distributed embedded control system integrating ESP32 (FreeRTOS), STM32, Arduino, and TI LaunchPad MCUs over SPI/I2C with aggregated data streamed over UART.}
+        \resumeItem{Developed Zephyr RTOS firmware on a Teensy 4.1 for stepper-based control of a 6-axis robotic arm; led migration to a CAN-FD architecture with BLDC motors for closed-loop torque control and higher bandwidth.}
+        \resumeItem{Automated firmware validation using GitHub Actions CI and Catch2 unit testing, improving regression coverage.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Undergraduate Research Assistant}{May 2026 -- Present}
+      {University of British Columbia --- Supervisor: Dr. Lutz Lampe}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Researching battery-less platforms for the Internet of Underwater Things by simulating and optimizing piezoelectric energy harvesting circuits (SEH, SSHI, SECE) in LTspice and Simulink/Simscape.}
+        \resumeItem{Designing embedded power-management hardware in KiCad integrating AC--DC rectifiers, boost converters, and switching circuitry; verifying simulated waveforms against theoretical models for power optimization.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{Graphics Rendering \& VGA Display} $|$ \emph{SystemVerilog, FPGA, VGA Adapter}}{}
+      \resumeItemListStart
+        \resumeItem{Implemented graphics rendering pipelines and Bresenham circle-drawing algorithms in SystemVerilog for a 160$\times$120 VGA display on a DE1-SoC FPGA, designing RTL datapaths for single-cycle-per-pixel rendering.}
+        \resumeItem{Debugged timing and logic issues through signal-level simulation and waveform inspection, optimizing rendering throughput at the hardware level.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{ARC4 Hardware Decryption} $|$ \emph{SystemVerilog, FPGA, Quartus, ModelSim}}{}
+      \resumeItemListStart
+        \resumeItem{Engineered a parallelized ARC4 stream cipher decryption engine with 8 independent cores to accelerate brute-force key search, coordinating parallel on-chip memory accesses via FSM-controlled datapaths.}
+        \resumeItem{Developed verification testbenches with waveform analysis and \texttt{.memh}-based memory initialization to validate RTL functionality, timing, and correctness.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Memory Allocator Implementation} $|$ \emph{C, Systems Programming}}{}
+      \resumeItemListStart
+        \resumeItem{Developed a custom \texttt{malloc}/\texttt{free}/\texttt{realloc} allocator in C using an implicit free list with 8-byte alignment; used pointer arithmetic to manage block metadata, fragmentation, and memory coalescing for efficient heap utilization.}
+      \resumeItemListEnd
+
+    % \resumeProjectHeading
+    %   {\textbf{Adversarial Robustness Evaluation} $|$ \emph{PyTorch, CNN, Computer Vision}}{}
+    %   \resumeItemListStart
+    %     \resumeItem{Implemented FGSM and PGD adversarial attack pipelines in PyTorch to evaluate VGG-16 model robustness; engineered a modular, configurable attack framework to analyze perturbation levels and Attack Success Rates.}
+    %   \resumeItemListEnd
+
+    % \resumeProjectHeading
+    %   {\textbf{OS161 Kernel Development} $|$ \emph{C, GDB, Operating Systems}}{}
+    %   \resumeItemListStart
+    %     \resumeItem{Implemented virtual memory subsystems (TLB fault handling, demand paging, process isolation), system calls (fork, execv, file I/O), and thread synchronization primitives in C; debugged concurrency and memory issues using GDB.}
+    %   \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\end{document}

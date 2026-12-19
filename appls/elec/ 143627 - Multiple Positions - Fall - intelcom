@@ -1,0 +1,151 @@
+% Tailored resume for Intelcom - Software Development Intern, Embedded Software (2026)
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #4} \\
+      \textit{\small#3} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand{\labelitemi}{$\circ$}
+\renewcommand\labelitemii{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Jodh Singh Nahal} \\ \vspace{1pt}
+    \small 778-538-2351 $|$
+    \href{mailto:nahal.jodhsingh@gmail.com}{\underline{nahal.jodhsingh@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/jodhsinghnahal/}{\underline{linkedin.com/in/jodhsinghnahal}} $|$
+    \href{https://github.com/jodhsinghnahal}{\underline{github.com/jodhsinghnahal}}
+\end{center}
+
+\section{Education}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {University of British Columbia}{Expected May 2028}
+      {Bachelor of Applied Science in Computer Engineering}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Presidential Scholars Award (\$60,000), Dean's Honour List, available 4 or 8 months, CGPA: 84.7\%.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+     \textbf{Languages}{: C/C++, Python, Java, Bash, SQL, JavaScript, ARM Assembly} \\
+     \textbf{Embedded \& Linux}{: Embedded Linux, Linux, multi-threading, MQTT, CAN-FD, UART, SPI, I2C, SocketCAN} \\
+     \textbf{Tools \& DevOps}{: Git, Docker, Jenkins, CMake, GDB, Jira, Confluence, JTAG, Logic Analyzers} \\
+     \textbf{Platforms}{: Raspberry Pi, STM32, ESP32, Teensy, TI C2000, Zephyr RTOS, FreeRTOS}
+}}
+\end{itemize}
+
+\section{Experience}
+\resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Test / Embedded Development Co-op}{May 2024 -- Aug 2025}
+      {Xantrex}{Burnaby, BC}
+      \resumeItemListStart
+        \resumeItem{Designed and implemented a multi-threaded, object-oriented C++ firmware architecture on embedded Linux (Raspberry Pi) to parse CAN frames from attached STM32 peripherals and publish structured data over MQTT; replaced a $\sim$60k-line Python codebase with a clean, maintainable architecture.}
+        \resumeItem{Achieved $7\times$ increase in connected device capacity and 90\% CPU reduction versus the prior implementation; applied code profiling to eliminate concurrency bottlenecks and optimize real-time throughput.}
+        \resumeItem{Extended firmware to support NMEA 2000 and a proprietary UART battery protocol, integrating new peripheral communication paths without disrupting the existing software architecture.}
+        \resumeItem{Developed Python scripts to autogenerate scalable C++ class hierarchies from SQLite and Excel data, eliminating manual boilerplate and streamlining software update delivery across product lines.}
+        \resumeItem{Developed Python HIL CAN and UART simulators to automate 100+ verification tests; executed system-level regression testing and reported defects via Jira and Confluence.}
+        \resumeItem{Conducted code reviews, troubleshot CAN and BLE communication faults on embedded platforms, and reduced build times by $5\times$ using Docker, Jenkins, and CMake CI/CD pipelines.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Embedded Systems Developer}{Sept 2023 -- Present}
+      {UBC Rover}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Led a team of 3 engineers to develop a distributed embedded control system on ESP32 (FreeRTOS) and STM32 MCUs over SPI/I2C with data streamed over UART.}
+        \resumeItem{Developed Zephyr RTOS firmware on a Teensy 4.1 for a 6-axis robotic arm; led migration to a CAN-FD architecture with an Intel NUC interfacing SocketCAN to bridge peripheral data into ROS2.}
+        \resumeItem{Automated firmware regression testing using GitHub Actions CI and Catch2 unit tests.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Undergraduate Research Assistant}{May 2026 -- Present}
+      {University of British Columbia --- Supervisor: Dr. Lutz Lampe}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Simulating piezoelectric energy harvesting interface circuits in Simulink/Simscape and LTspice to optimize power extraction; designing power management hardware in KiCad.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{OS161 Kernel Development} $|$ \emph{C, GDB, MIPS, Operating Systems}}{}
+      \resumeItemListStart
+        \resumeItem{Implemented virtual memory (TLB fault handling, demand paging, process isolation) and core system calls (fork, execv, file I/O) in a C-based OS kernel; engineered synchronization primitives.}
+        \resumeItem{Debugged concurrency and memory-management issues using GDB across a large multi-file C codebase; maintained a consistent, testable code structure throughout iterative development.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Multimodal AI Messenger} $|$ \emph{Node.js, WebSocket, MongoDB, Express}}{}
+      \resumeItemListStart
+        \resumeItem{Built a full-stack real-time messaging platform using Node.js and MongoDB with WebSockets; implemented SHA-256 salt-based authentication, a multi-turn AI context pipeline, and a responsive media-upload frontend.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\end{document}

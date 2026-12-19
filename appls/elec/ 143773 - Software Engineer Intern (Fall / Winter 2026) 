@@ -1,0 +1,161 @@
+% 1 page resume tailored for Cohere - Software Engineering Intern
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #4} \\
+      \textit{\small#3} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand{\labelitemi}{$\circ$}
+\renewcommand\labelitemii{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Jodh Singh Nahal} \\ \vspace{1pt}
+    \small 778-538-2351 $|$
+    \href{mailto:nahal.jodhsingh@gmail.com}{\underline{nahal.jodhsingh@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/jodhsinghnahal/}{\underline{linkedin.com/in/jodhsinghnahal}} $|$
+    \href{https://github.com/jodhsinghnahal}{\underline{github.com/jodhsinghnahal}}
+\end{center}
+
+\section{Education}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {University of British Columbia}{Expected May 2028}
+      {Bachelor of Applied Science in Computer Engineering}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{UBC Presidential Scholars Award (\$60,000), Dean's Honour List, CGPA: 84.7\%.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+     \textbf{Languages}{: Python, C/C++, JavaScript, SQL, Bash, HTML/CSS} \\
+     \textbf{AI/ML \& Data}{: PyTorch, LLM API Integration (Gemini), YOLOv8, OpenCV} \\
+     \textbf{Full-Stack}{: Node.js, Express, Flask, REST APIs, WebSockets, Linux/Unix, MongoDB, SQLite} \\
+     \textbf{DevOps \& Tooling}{: Docker, Jenkins, GitHub Actions CI/CD, Git, Jira, Sphinx (Documentation), GDB}
+}}
+\end{itemize}
+
+\section{Experience}
+\resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Test / Backend Development Co-op}{May 2024 -- Aug 2025}
+      {Xantrex}{Burnaby, BC}
+      \resumeItemListStart
+        \resumeItem{Designed robust data pipelines using Python to autogenerate scalable C++ code from SQLite/Excel datasets, eliminating boilerplate coding and accelerating the delivery of application data to the API platform.}
+        \resumeItem{Engineered a high-performance, multi-threaded C++ backend server architecture on Linux to parse and route high-frequency data, achieving a $7\times$ capacity increase and $90\%$ CPU reduction over previous systems.}
+        \resumeItem{Built internal tooling and automated CI/CD cross-compilation pipelines utilizing Docker, Jenkins, and CMake, reducing build times by $5\times$ to help the engineering team iterate and deploy faster.}
+        \resumeItem{Developed strong technical writing skills by meticulously maintaining internal and external-facing technical documentation, architectural specs, and test reports utilizing Sphinx, PlantUML, and Confluence.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Embedded Systems Developer}{Sept 2023 -- Present}
+      {UBC Rover}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Developed scalable telemetry infrastructure utilizing distributed MCUs to stream multi-sensor data pipelines to a central ROS2 server over CAN-FD and UART.}
+        \resumeItem{Maintained internal developer utilities by automating firmware validation via GitHub Actions CI and Catch2 unit testing, ensuring high reliability for production merges.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Undergraduate Research Assistant}{May 2026 -- Present}
+      {University of British Columbia --- Supervisor: Dr. Lutz Lampe}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Implemented modeling and simulation algorithms for autonomous, battery-less systems; analyzed theoretical data architectures for efficient environmental energy harvesting platforms.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+
+  \resumeProjectHeading
+    {\textbf{Multimodal AI Messenger Platform} $|$ \emph{Node.js, WebSockets, MongoDB, Google Gemini API}}{}
+    \resumeItemListStart
+      \resumeItem{Shipped a user-facing, full-stack messaging application integrating the Gemini LLM API to power advanced capabilities including natural language processing, semantic context generation, and multimodal image analysis.}
+      \resumeItem{Engineered a multi-turn context pipeline to improve AI conversational performance and implemented a scalable backend using Node.js, WebSockets for real-time updates, and robust SHA256 salt-based user authentication.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{Behaviour Cloning for ML Control} $|$ \emph{PyTorch, MuJoCo, NumPy, Python}}{}
+    \resumeItemListStart
+      \resumeItem{Designed a robust data pipeline utilizing PyGame to collect, filter, and structure extensive datasets of human-guided interactions to train a Deep Neural Network (DNN).}
+      \resumeItem{Trained a PyTorch model mapping state observations to predictions, optimizing reaching precision through the development of a custom distance-weighted loss function within a dm\_control physics simulation environment.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{BlindVision Real-Time API} $|$ \emph{Python, Flask, YOLOv8, JavaScript}}{}
+    \resumeItemListStart
+      \resumeItem{Built a cloud-deployed backend API using Python and Flask, seamlessly integrating a YOLOv8 computer vision model to deliver real-time AI audio descriptions to a responsive JavaScript frontend for visually impaired users.}
+    \resumeItemListEnd
+    
+  \resumeProjectHeading
+    {\textbf{OnlyVim System Daemon} $|$ \emph{Python, Linux, D-Bus, RPC}}{}
+    \resumeItemListStart
+      \resumeItem{Developed a scalable Linux background daemon enabling global text editing with Neovim keybindings; designed low-latency event-handling architecture and inter-process communication (IPC) via D-Bus and RPC interfaces.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\end{document}

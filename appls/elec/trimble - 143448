@@ -1,0 +1,160 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} 
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #4} \\
+      \textit{\small#3} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand{\labelitemi}{$\circ$}
+\renewcommand\labelitemii{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Jodh Singh Nahal} \\ \vspace{1pt}
+    \small 778-538-2351 $|$ \href{mailto:nahal.jodhsingh@gmail.com}{\underline{nahal.jodhsingh@gmail.com}} $|$ 
+    \href{https://www.linkedin.com/in/jodhsinghnahal/}{\underline{linkedin.com/in/jodhsinghnahal}} $|$
+    \href{https://github.com/jodhsinghnahal}{\underline{github.com/jodhsinghnahal}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of British Columbia}{Vancouver, BC}
+      {Bachelor of Applied Science in Computer Engineering (3rd Year Completed)}{2022 -- 2027}
+      \resumeItemListStart
+        \resumeItem{\textbf{Awards:} UBC Presidential Scholars Award (\$60,000), BC Young Innovator Scholarship, BC Science Fair Provincial Scholarship, Dean’s Honour List.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: C/C++, Python, SystemVerilog, ARM Assembly, Java, SQL, JavaScript, HTML/CSS} \\
+     \textbf{Hardware \& Protocols}{: CAN-FD, RV-C, NMEA 2000, I2C, SPI, UART, Modbus, MQTT, Bluetooth, LiDAR} \\
+     \textbf{Tools}{: Linux (Ubuntu), Zephyr RTOS, FreeRTOS, ROS, Docker, Jenkins, Git, Jira, GDB, Logic Analyzers} \\
+     \textbf{Platforms}{: STM32, ESP32, TI C2000/Launchpad, Teensy, Raspberry Pi, DE1-SoC FPGA}
+    }}
+ \end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Embedded Software Engineering Co-op}{May 2024 -- Aug 2025}
+      {Xantrex}{Burnaby, BC}
+      \resumeItemListStart
+        \resumeItem{Engineered a large-scale multi-threaded, non-blocking \textbf{C++ firmware} codebase for a Raspberry Pi gateway to parse RV-C CAN frames and publish structured MQTT messages, replacing 60k lines of legacy Python.}
+        \resumeItem{Achieved a \textbf{7x increase} in device capacity and \textbf{90\% reduction} in CPU usage by migrating to the C++ architecture and leveraging code profiling to eliminate bottlenecks.}
+        \resumeItem{Developed \textbf{Hardware-in-the-Loop (HIL)} simulators in Python to execute 100+ verification tests, validating real-time performance and communication fault handling.}
+        \resumeItem{Streamlined development by implementing a \textbf{CI/CD pipeline} using Docker and Jenkins for automated cross-compilation, reducing build times by $5\times$.}
+        \resumeItem{Performed methodical debugging of system-level faults on inverters using logic analyzers and oscilloscopes to resolve critical hardware-software communication bottlenecks.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Lead Embedded Engineer}{Sept 2023 -- Present}
+      {UBC Rover}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Leading a team of 3 to architect a distributed \textbf{Control Base} telemetry system integrating ESP32 (FreeRTOS), STM32, and TI Launchpad nodes over SPI/I2C and UART.}
+        \resumeItem{Developing \textbf{Zephyr RTOS} firmware on Teensy 4.1 for a 6-axis robotic arm, migrating to a \textbf{CAN-FD} architecture for high-bandwidth closed-loop torque control.}
+        \resumeItem{Interfacing an Intel NUC onboard PC with SocketCAN to bridge raw sensor data (IMU, Encoders) to \textbf{ROS} for high-precision autonomous navigation and perception-based localization.}
+        \resumeItem{Built a real-time ROS–Arduino pipeline to dynamically modulate camera framerates based on hardware potentiometer inputs.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Undergraduate Research Assistant}{May 2026 -- Present}
+      {University of British Columbia --- Supervisor: Dr. Lutz Lampe}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Researching battery-less platforms for the \textbf{Internet of Underwater Things}; simulating piezoelectric energy harvesting interface circuits in MATLAB and LTspice to optimize power extraction.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart          
+      \resumeProjectHeading
+          {\textbf{OnlyVim Linux Daemon} $|$ \emph{Python, D-Bus, RPC, Linux Automation}}{}
+          \resumeItemListStart
+            \resumeItem{Developing a system-level service to globally remap keyboard inputs via inter-process communication (D-Bus), enabling Neovim-style navigation across the Linux desktop environment.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{BlindVision (Full-Stack IoT)} $|$ \emph{Python, OpenCV, Flask, HTML/CSS, Gemini API}}{}
+          \resumeItemListStart
+            \resumeItem{Built a full-stack application providing real-time AI audio descriptions for the visually impaired; integrated \textbf{YOLOv8} for object detection and a \textbf{JavaScript/HTML} frontend for user interaction.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Simple RISC Machine} $|$ \emph{Verilog, ModelSim, FPGA, Quartus}}{}
+          \resumeItemListStart
+            \resumeItem{Designed a 16-bit RISC CPU in Verilog comprising an ALU, register file, and state machine to execute a reduced ARM instruction set on a DE1-SoC FPGA.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}

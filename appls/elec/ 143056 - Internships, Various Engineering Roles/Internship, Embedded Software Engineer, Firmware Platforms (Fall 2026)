@@ -1,0 +1,158 @@
+% Tailored resume for Tesla - Firmware Platforms Engineering Intern (Fall 2026)
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #4} \\
+      \textit{\small#3} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand{\labelitemi}{$\circ$}
+\renewcommand\labelitemii{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Jodh Singh Nahal} \\ \vspace{1pt}
+    \small 778-538-2351 $|$
+    \href{mailto:nahal.jodhsingh@gmail.com}{\underline{nahal.jodhsingh@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/jodhsinghnahal/}{\underline{linkedin.com/in/jodhsinghnahal}} $|$
+    \href{https://github.com/jodhsinghnahal}{\underline{github.com/jodhsinghnahal}}
+\end{center}
+
+\section{Education}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {University of British Columbia}{Expected May 2028}
+      {Bachelor of Applied Science in Computer Engineering}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Presidential Scholars Award (\$60,000), Dean's Honour List, available 4 or 8 months, CGPA: 84.7\%.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+     \textbf{Languages}{: C, C++, Python, Bash, ARM Assembly, SystemVerilog, MATLAB} \\
+     \textbf{RTOS \& Bare-Metal}{: Zephyr RTOS, FreeRTOS, STM32/ESP32/TI C2000, FPGA} \\
+     \textbf{Protocols \& Interfaces}{: CAN-FD, SocketCAN, UART, SPI, I2C, MQTT, NMEA 2000, RV-C} \\
+     \textbf{Debug \& Tools}{: JTAG, Logic Analyzers, Oscilloscopes, GDB, CMake, Docker, Jenkins, Git}
+}}
+\end{itemize}
+
+\section{Experience}
+\resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Test / Embedded Development Co-op}{May 2024 -- Aug 2025}
+      {Xantrex}{Burnaby, BC}
+      \resumeItemListStart
+        \resumeItem{Designed and implemented a multi-threaded, non-blocking C++ firmware architecture on Linux-based Raspberry Pi gateways to parse RV-C CAN frames from STM32 devices and publish structured messages over MQTT.}
+        \resumeItem{Achieved $7\times$ increase in device capacity and 90\% reduction in CPU usage versus the prior Python implementation; applied code profiling to identify and eliminate real-time performance bottlenecks.}
+        \resumeItem{Extended firmware to support NMEA 2000 and a proprietary UART battery protocol, integrating new embedded peripherals without disrupting the existing architecture.}
+        \resumeItem{Developed Python Hardware-in-the-Loop (HIL) CAN and UART simulators to execute 100+ automated verification tests, validating edge cases and stress-testing real-time firmware behavior.}
+        \resumeItem{Troubleshot CAN and BLE communication faults on embedded inverter and charger platforms using oscilloscopes, logic analyzers, multimeters, and PCAN-USB adapters.}
+        \resumeItem{Reduced build times by $5\times$ by implementing CI/CD cross-compilation pipelines using Docker, Jenkins, and CMake targeting embedded Linux platforms.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Embedded Systems Developer}{Sept 2023 -- Present}
+      {UBC Rover}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Developed a 16-channel telemetry system on a TI C2000 using ePWM-triggered ADC interrupts to stream peripheral data over SCI/UART; debugged hardware integration using JTAG in Code Composer Studio.}
+        \resumeItem{Developed Zephyr RTOS firmware on a Teensy 4.1 for stepper-based control of a 6-axis robotic arm; led migration to a CAN-FD architecture with Moteus r4.11 BLDC controllers for closed-loop torque control.}
+        \resumeItem{Led a team of 3 engineers to develop a distributed FreeRTOS control system on ESP32 and STM32 MCUs, aggregating inputs from joysticks, encoders, and potentiometers over SPI/I2C with data streamed over UART.}
+        \resumeItem{Automated firmware regression testing using GitHub Actions CI and Catch2 unit testing.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Undergraduate Research Assistant}{May 2026 -- Present}
+      {University of British Columbia --- Supervisor: Dr. Lutz Lampe}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Simulating piezoelectric energy harvesting interface circuits in Simulink/Simscape and LTspice to optimize power extraction; designing power management hardware in KiCad.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{OS161 Kernel Development} $|$ \emph{C, GDB, MIPS, Operating Systems}}{}
+      \resumeItemListStart
+      \resumeItem{Developed kernel-level support for system calls (fork, execv, file I/O) and engineered synchronization primitives (locks, condition variables) to handle concurrency and race conditions.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Memory Allocator Implementation} $|$ \emph{C, Systems Programming}}{}
+      \resumeItemListStart
+        \resumeItem{Implemented a custom \texttt{malloc}/\texttt{free}/\texttt{realloc} allocator in C using an implicit free list with 8-byte alignment, block headers, and memory coalescing for efficient heap utilization.}
+        \resumeItem{Used pointer arithmetic to manage block metadata and implemented heap consistency checkers to detect corrupted headers, double-free errors, and buffer overflows.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Simple RISC Machine} $|$ \emph{Verilog, FPGA, Quartus, ModelSim}}{}
+      \resumeItemListStart
+        \resumeItem{Designed and verified a RISC CPU in Verilog comprising an ALU, register file, RAM, program counter, and FSM-based control unit executing a reduced ARM instruction set on a DE1-SoC FPGA.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\end{document}

@@ -1,0 +1,156 @@
+% 1 page resume – tailored for Lumentum Hermetics Systems Development Co-op
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #4} \\
+      \textit{\small#3} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand{\labelitemi}{$\circ$}
+\renewcommand\labelitemii{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Jodh Singh Nahal} \\ \vspace{1pt}
+    \small 778-538-2351 $|$
+    \href{mailto:nahal.jodhsingh@gmail.com}{\underline{nahal.jodhsingh@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/jodhsinghnahal/}{\underline{linkedin.com/in/jodhsinghnahal}} $|$
+    \href{https://github.com/jodhsinghnahal}{\underline{github.com/jodhsinghnahal}}
+\end{center}
+
+\section{Education}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {University of British Columbia}{Expected May 2028}
+      {Bachelor of Applied Science in Computer Engineering}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{UBC Presidential Scholars Award (\$60,000), Dean's Honour List, available 4, 8, or 12 months, CGPA: 84.7\%.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+     \textbf{Languages}{: Python, C/C++, Bash, SQL, JavaScript} \\
+     \textbf{Simulation \& Analysis}{: MATLAB Simulink/Simscape, LTspice, circuit modeling, waveform analysis} \\
+     \textbf{Computer Vision \& AI}{: OpenCV, YOLOv8, PyTorch, Google Gemini API} \\
+     \textbf{Automation \& DevOps}{: Python scripting, Docker, Jenkins, GitHub Actions CI/CD, Linux/Unix, Git} \\
+     \textbf{Hardware \& Tools}{: KiCad, Logic Analyzers, Oscilloscopes, Multimeters, STM32, Raspberry Pi, FPGA (DE1-SoC)}
+}}
+\end{itemize}
+
+\section{Experience}
+\resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Undergraduate Research Assistant}{May 2026 -- Present}
+      {University of British Columbia --- Supervisor: Dr. Lutz Lampe}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Designed and conducted simulation experiments to characterize piezoelectric energy harvesting interface circuits (SSHI, AC--DC rectifiers, boost converters) in MATLAB Simulink/Simscape and LTspice for battery-less IoUT platforms.}
+        \resumeItem{Systematically varied circuit parameters to investigate the influence of process factors on harvested power output; validated simulated voltage and power waveforms against theoretical mathematical models.}
+        \resumeItem{Designed power-management hardware in KiCad integrating rectifiers and switching circuitry for autonomous energy harvesting systems; produced detailed schematics and documentation for team review.}
+        \resumeItem{Presented experimental findings and progress updates to the research group, communicating results clearly across engineering disciplines.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Test / Embedded Development Co-op}{May 2024 -- Aug 2025}
+      {Xantrex}{Burnaby, BC}
+      \resumeItemListStart
+        \resumeItem{Developed Python scripts to automate data acquisition, code generation, and reporting workflows from SQLite and Microsoft Access/Excel data sources, significantly reducing manual effort in test and integration pipelines.}
+        \resumeItem{Designed Hardware-in-the-Loop (HIL) simulators to execute 100+ automated verification tests; designed test experiments covering edge cases and stress conditions, analyzed results, and documented findings.}
+        \resumeItem{Built CI/CD cross-compilation pipelines using Docker and Jenkins on Linux, reducing build times by $5\times$ and enabling reliable automated deployment of firmware to embedded gateway systems.}
+        \resumeItem{Troubleshot hardware-level faults on AC/DC power electronics (inverters, chargers, batteries) using oscilloscopes, logic analyzers, and multimeters; created detailed documentation using PlantUML and Sphinx.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Embedded Systems Developer}{Sept 2023 -- Present}
+      {UBC Rover}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Led hardware-software integration of a distributed control system across multiple MCU platforms; debugged inter-device communication and timing issues using JTAG, logic analyzers, and oscilloscopes.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{Behaviour Cloning for Robotic Control} $|$ \emph{PyTorch, MuJoCo, Python, dm\_control}}{}
+      \resumeItemListStart
+        \resumeItem{Designed controlled experiments to evaluate a 2-layer DNN for robotic joint torque prediction; developed a custom distance-weighted loss function and built an end-to-end data collection and GPU-accelerated evaluation pipeline.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Autonomous Traffic Sign Recognition (F1Tenth)} $|$ \emph{Python, YOLOv8, ROS, OpenCV}}{}
+      \resumeItemListStart
+        \resumeItem{Applied transfer learning to deploy a YOLOv8-nano computer vision model on 1,500+ curated images; integrated vision output with ROS nodes for context-aware autonomous driving behaviours.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{BlindVision} $|$ \emph{Python, Flask, YOLOv8, OpenCV, SQLite}}{}
+      \resumeItemListStart
+        \resumeItem{Built a real-time computer vision web app using YOLOv8 and OpenCV to deliver AI-powered audio descriptions for the visually impaired; Python Flask/SQLite backend deployed on PythonAnywhere.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\end{document}

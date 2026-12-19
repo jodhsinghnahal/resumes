@@ -1,0 +1,157 @@
+% 1 page resume - tailored for GM ADAS Software Test Co-op
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #4} \\
+      \textit{\small#3} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand{\labelitemi}{$\circ$}
+\renewcommand\labelitemii{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Jodh Singh Nahal} \\ \vspace{1pt}
+    \small 778-538-2351 $|$
+    \href{mailto:nahal.jodhsingh@gmail.com}{\underline{nahal.jodhsingh@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/jodhsinghnahal/}{\underline{linkedin.com/in/jodhsinghnahal}} $|$
+    \href{https://github.com/jodhsinghnahal}{\underline{github.com/jodhsinghnahal}}
+\end{center}
+
+\section{Education}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {University of British Columbia}{Expected May 2028}
+      {Bachelor of Applied Science in Computer Engineering}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Presidential Scholars Award (\$60,000), Dean's Honour List, available 12-months, CGPA: 84.7\%.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+     \textbf{Languages}{: C/C++, Python, MATLAB \& Simulink, SystemVerilog, ARM Assembly, SQL, JavaScript} \\
+     \textbf{Embedded \& Systems}{: Linux, RTOS, ROS, CAN-FD, SPI, I2C, UART, SocketCAN} \\
+     \textbf{Tools \& DevOps}{: Git, Docker, Jenkins (CI/CD), Jira, GDB, Logic Analyzers, Oscilloscopes, LTspice}
+}}
+\end{itemize}
+
+\section{Experience}
+\resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Test / Embedded Development Co-op}{May 2024 -- Aug 2025}
+      {Xantrex (Schneider Electric)}{Burnaby, BC}
+      \resumeItemListStart
+        \resumeItem{Developed Python Hardware-in-the-Loop (HIL) CAN and UART simulators to execute 100+ automated verification tests for Raspberry Pi gateways, validating edge cases and stress-testing real-time firmware performance.}
+        \resumeItem{Rebuilt a multi-threaded, non-blocking C++ firmware architecture on Linux to parse RV-C CAN frames from STM32 devices, achieving a $7\times$ increase in device capacity, 90\% CPU reduction, and $\sim$2\,s lower latency.}
+        \resumeItem{Developed Python scripts to auto-generate C++ code from SQLite/Excel data, eliminating manual boilerplate and reducing build times $5\times$ via Docker/Jenkins CI/CD cross-compilation pipelines.}
+        \resumeItem{Executed system-level regression testing and troubleshot CAN/BLE communication faults on embedded inverter and charger platforms using oscilloscopes, logic analyzers, multimeters, and PCAN-USB adapters.}
+        \resumeItem{Documented test results and reported defects via Jira and Confluence; presented firmware release to team and Product Managers.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Embedded Systems Developer}{Sept 2023 -- Present}
+      {UBC Rover}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Led a team of 3 engineers to develop a distributed embedded control system integrating ESP32 (FreeRTOS), STM32, Arduino, and TI LaunchPad MCUs over SPI/I2C with aggregated data streamed over UART.}
+        \resumeItem{Developed Zephyr RTOS firmware on a Teensy 4.1 for stepper-based control of a 6-axis robotic arm; led migration to a CAN-FD architecture using Moteus controllers \& BLDC motors for closed-loop torque control and more bandwidth.}
+        \resumeItem{Built a ROS--Arduino pipeline using rosserial, OpenCV, and Python nodes for camera frame rate control.}
+        \resumeItem {Automated firmware validation using GitHub Actions CI and Catch2 unit testing.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Undergraduate Research Assistant}{May 2026 -- Present}
+      {University of British Columbia --- Supervisor: Dr. Lutz Lampe}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Simulating and optimizing piezoelectric energy harvesting interface circuits (SEH, SSHI, SECE) in MATLAB/Simulink and LTspice; designing embedded power-management hardware in KiCad.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{Autonomous Racing and Traffic Sign Recognition (F1Tenth)} $|$ \emph{Python, YOLOv8, ROS2, LiDAR, OpenCV}}{}
+      \resumeItemListStart
+        \resumeItem{Architected a multi-node ROS2 stack integrating LiDAR, odometry, and camera data on a Jetson Nano.}
+        \resumeItem{Deployed a fine-tuned YOLOv8-nano model to recognize five traffic sign classes and trigger context-aware driving behaviours including emergency braking and adaptive speed control.}
+        \resumeItem{Engineered a hierarchical safety system (AEB + adaptive speed) for competitive, collision-free high-speed racing.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Behaviour Cloning for Robotic Control} $|$ \emph{PyTorch, MuJoCo, MATLAB, NumPy}}{}
+      \resumeItemListStart
+        \resumeItem{Designed a 2-layer DNN in PyTorch to map robotic state observations to joint torque predictions; improved precision via a custom distance-weighted loss function and created datasets of human-guided interactions.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{OS161 Kernel Development} $|$ \emph{C, GDB, MIPS, Operating Systems}}{}
+      \resumeItemListStart
+        \resumeItem{Implemented virtual memory (TLB fault handling, demand paging), system calls (fork, execv, file I/O), and synchronization primitives (locks, CVs) with GDB debugging in a large-scale C codebase.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\end{document}

@@ -1,0 +1,152 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} 
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #4} \\
+      \textit{\small#3} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand{\labelitemi}{$\circ$}
+\renewcommand\labelitemii{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Jodh Singh Nahal} \\ \vspace{1pt}
+    \small 778-538-2351 $|$ \href{mailto:nahal.jodhsingh@gmail.com}{\underline{nahal.jodhsingh@gmail.com}} $|$ 
+    \href{https://www.linkedin.com/in/jodhsinghnahal/}{\underline{linkedin.com/in/jodhsinghnahal}} $|$
+    \href{https://github.com/jodhsinghnahal}{\underline{github.com/jodhsinghnahal}}
+\end{center}
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of British Columbia}{Vancouver, BC}
+      {Bachelor of Applied Science in Computer Engineering}{Expected May 2028}
+      \resumeItemListStart
+        \resumeItem{\textbf{Awards:} UBC Presidential Scholars Award (\$60,000), Dean's Honour List, BC Young Innovator Scholarship.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{AI \& Machine Learning}{: Vision Language Models (VLM), YOLOv8, OpenCV} \\
+     \textbf{Deployment \& Systems}{: Linux (Ubuntu/Debian), Docker, GitHub Actions} \\
+     \textbf{Languages}{: Python, C/C++, SystemVerilog, Bash, SQL, ARM Assembly} \\
+     \textbf{Hardware \& Edge}{: Intel NUC, Raspberry Pi, Jetson, STM32, ESP32, FPGA, SocketCAN}
+    }}
+ \end{itemize}
+
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Embedded Software Engineering Co-op}{May 2024 -- Aug 2025}
+      {Xantrex}{Burnaby, BC}
+      \resumeItemListStart
+        \resumeItem{Optimized Linux-based gateway performance, reducing CPU utilization by 90\% and eliminating I/O bottlenecks to allow for deployment in resource-constrained industrial environments.}
+        \resumeItem{Implemented Python-based automation and data processing scripts to interpret high-bandwidth sensor data (CAN RV-C) and publish structured insights via networked interfaces.}
+        \resumeItem{Managed complex Linux development environments using Docker and Jenkins CI/CD, ensuring consistent cross-compilation for edge hardware targets.}
+        \resumeItem{Engineered multithreaded software architectures to handle concurrent sensor data streams, aligning with Nutrien's focus on real-time process monitoring and operational insights.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Embedded Systems \& Firmware Developer}{Sept 2023 -- Present}
+      {UBC Rover}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Architected a vision-based perception pipeline on an Intel NUC (onboard edge PC) using ROS2 and OpenCV for real-time autonomous navigation and obstacle detection.}
+        \resumeItem{Developed distributed Python nodes to process visual data and telemetry, coordinating sensor-fusion agents to enhance operational decision-making in the field.}
+        \resumeItem{Configured local Linux environments and shell scripts to automate deployment of vision software, supporting internet-isolated field testing environments.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Undergraduate Research Assistant}{May 2026 -- Present}
+      {University of British Columbia --- Supervisor: Dr. Lutz Lampe}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Researching battery-less platforms for the Internet of Underwater Things by simulating piezoelectric energy harvesting interface circuits in MATLAB and LTspice to optimize power extraction.}
+        \resumeItem{Designing power management hardware in KiCad, integrating AC--DC rectifiers and boost converters.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Projects}
+    \resumeSubHeadingListStart          
+      \resumeProjectHeading
+          {\textbf{BlindVision AI Platform} $|$ \emph{VLM, YOLOv8, Flask, Python, OpenCV}}{}
+          \resumeItemListStart
+            \resumeItem{Built a full-stack AI-enabled application utilizing YOLOv8 for real-time visual interpretation and integrated Gemini-based vision capabilities for natural language context generation.}
+            \resumeItem{Developed server-side processing for visual data summarization, demonstrating the integration of vision and language models for summarization and insight generation.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{OnlyVim Linux Daemon} $|$ \emph{Unix SysAdmin, Python, D-Bus}}{}
+          \resumeItemListStart
+            \resumeItem{Developed a background service for global input remapping on Linux, demonstrating strong proficiency in Unix/Linux system administration and local process automation.}
+          \resumeItemListEnd
+          
+      \resumeProjectHeading
+          {\textbf{Autonomous Traffic Sign Perception} $|$ \emph{YOLOv8, Edge AI, Python}}{}
+          \resumeItemListStart
+            \resumeItem{Deployed lightweight YOLOv8 models on resource-constrained platforms for real-time perception; optimized model parameters to maintain high-performance inference within fixed memory limits.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+\end{document}
+

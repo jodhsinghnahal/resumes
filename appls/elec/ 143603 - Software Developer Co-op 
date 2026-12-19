@@ -1,0 +1,157 @@
+% 1 page resume tailored for Cambio Earth - Software Developer Co-op
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #4} \\
+      \textit{\small#3} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand{\labelitemi}{$\circ$}
+\renewcommand\labelitemii{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Jodh Singh Nahal} \\ \vspace{1pt}
+    \small 778-538-2351 $|$
+    \href{mailto:nahal.jodhsingh@gmail.com}{\underline{nahal.jodhsingh@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/jodhsinghnahal/}{\underline{linkedin.com/in/jodhsinghnahal}} $|$
+    \href{https://github.com/jodhsinghnahal}{\underline{github.com/jodhsinghnahal}}
+\end{center}
+
+\section{Education}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {University of British Columbia}{Expected May 2028}
+      {Bachelor of Applied Science in Computer Engineering (Entering 3rd Year)}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{UBC Presidential Scholars Award (\$60,000), Dean's Honour List, CGPA: 84.7\%.}
+        \resumeItem{Relevant Coursework: Data Structures \& Algorithms, Operating Systems, Database Management, Software Engineering.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+     \textbf{Languages}{: Java, C/C++, JavaScript, HTML, CSS, Python, SQL, Bash} \\
+     \textbf{Web \& Cloud}{: Node.js, Express, Flask, REST APIs, WebSockets, JSON, Cloud Deployments} \\
+     \textbf{Databases}{: MS SQL, MySQL, SQLite, MongoDB, Relational Database Design} \\
+     \textbf{Testing \& CI/CD}{: Automated Testing Scripts, Catch2, Docker, Jenkins, GitHub Actions, Jira, Git} \\
+     \textbf{Concepts}{: Agile/Scrum, Full-Stack Development, User Stories, End-to-End Delivery, Safety-Critical Systems}
+}}
+\end{itemize}
+
+\section{Experience}
+\resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Test / Development Co-op}{May 2024 -- Aug 2025}
+      {Xantrex}{Burnaby, BC}
+      \resumeItemListStart
+        \resumeItem{Worked in a collaborative Agile/Scrum environment to develop safety-critical C++ firmware, taking features from requirements gathering and user-story refinement through to production release.}
+        \resumeItem{Developed Python automation scripts to generate scalable code directly from SQL, SQLite, and MS Excel databases, streamlining the integration of application data into the main software branch.}
+        \resumeItem{Authored and executed manual and automated testing scripts using custom software/hardware simulators to validate system performance, stress-test edge cases, and deploy reliable code.}
+        \resumeItem{Partnered with cross-functional teams to investigate software bug reports, executing root-cause analysis and maintaining the code base using Git, Jira, and industry best practices.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Software \& Systems Developer}{Sept 2023 -- Present}
+      {UBC Rover}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Led a team of 3 engineers to build a distributed telemetry software system deployed for offline field use, aggregating multi-sensor inputs and real-time operational data.}
+        \resumeItem{Built robust automated testing pipelines using GitHub Actions CI and Catch2 unit testing frameworks to validate code integrity before merging into the production branch.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Undergraduate Research Assistant}{May 2026 -- Present}
+      {University of British Columbia --- Supervisor: Dr. Lutz Lampe}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Developed simulation scripts to model dynamic environmental energy-harvesting systems, documenting analyses and contributing to research for sustainable, autonomous IoT infrastructure monitoring.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+
+  \resumeProjectHeading
+    {\textbf{BlindVision Full-Stack Web Application} $|$ \emph{JavaScript, HTML, CSS, Python (Flask), SQLite}}{}
+    \resumeItemListStart
+      \resumeItem{Developed an end-to-end full-stack web application providing real-time AI audio descriptions to assist the visually impaired, deploying a responsive JavaScript/HTML/CSS frontend with a Flask REST API backend.}
+      \resumeItem{Engineered a relational SQLite database schema to securely store and retrieve user session data and preferences.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{Multimodal AI Messenger System} $|$ \emph{Node.js, WebSockets, MongoDB, APIs}}{}
+    \resumeItemListStart
+      \resumeItem{Built a concurrent, cloud-deployed web application utilizing Node.js and MongoDB to handle real-time geospatial/media data updates via WebSockets.}
+      \resumeItem{Managed the full software lifecycle of the platform, including requirements gathering for media upload functionalities, secure API integrations, and database performance optimization.}
+    \resumeItemListEnd
+    
+  \resumeProjectHeading
+    {\textbf{Autonomous Environment Recognition} $|$ \emph{Python, YOLOv8, OpenCV, ROS}}{}
+    \resumeItemListStart
+      \resumeItem{Deployed a YOLOv8 computer vision model via transfer learning to identify environmental hazards and traffic signs in real-time, executing context-aware programmatic responses to simulate safety-critical field warnings.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\end{document}

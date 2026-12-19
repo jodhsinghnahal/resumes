@@ -1,0 +1,159 @@
+% Tailored resume for Tesla - Software Engineering Intern, Wireless Systems (Fall 2026)
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #4} \\
+      \textit{\small#3} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand{\labelitemi}{$\circ$}
+\renewcommand\labelitemii{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Jodh Singh Nahal} \\ \vspace{1pt}
+    \small 778-538-2351 $|$
+    \href{mailto:nahal.jodhsingh@gmail.com}{\underline{nahal.jodhsingh@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/jodhsinghnahal/}{\underline{linkedin.com/in/jodhsinghnahal}} $|$
+    \href{https://github.com/jodhsinghnahal}{\underline{github.com/jodhsinghnahal}}
+\end{center}
+
+\section{Education}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {University of British Columbia}{Expected May 2028}
+      {Bachelor of Applied Science in Computer Engineering}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Presidential Scholars Award (\$60,000), Dean's Honour List, available 4 or 8 months, CGPA: 84.7\%.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+     \textbf{Languages}{: C/C++, Python, Bash, ARM Assembly, SystemVerilog, SQL} \\
+     \textbf{Wireless \& Protocols}{: Bluetooth/BLE, MQTT, CAN-FD, UART, SPI, I2C, SocketCAN, NMEA 2000} \\
+     \textbf{Embedded \& Linux}{: Linux, Zephyr RTOS, FreeRTOS, ROS2} \\
+     \textbf{Platforms \& Tools}{: STM32, ESP32, Raspberry Pi, Teensy, Jetson Nano, JTAG, GDB, Docker, Jenkins, Git}
+}}
+\end{itemize}
+
+\section{Experience}
+\resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Test / Embedded Development Co-op}{May 2024 -- Aug 2025}
+      {Xantrex (Schneider Electric)}{Burnaby, BC}
+      \resumeItemListStart
+        \resumeItem{Developed a multi-threaded, non-blocking C++ firmware architecture on Linux-based Raspberry Pi gateways to parse RV-C CAN frames from STM32 devices and publish structured telemetry messages over MQTT.}
+        \resumeItem{Extended firmware to support NMEA 2000 and a proprietary UART battery communication protocol.}
+        \resumeItem{Achieved $7\times$ increase in device capacity and 90\% reduction in CPU usage versus the prior Python implementation; used profiling to eliminate concurrency bottlenecks in the multi-threaded architecture.}
+        \resumeItem{Developed Python scripts to autogenerate scalable C++ object-oriented code from SQLite and Excel data, eliminating manual boilerplate across firmware modules.}
+        \resumeItem{Executed system-level regression testing and troubleshot CAN and Bluetooth/BLE communication faults on embedded inverter and chargers using oscilloscopes, logic analyzers, PCAN-USB adapters, and BLE sniffers.}
+        \resumeItem{Reduced build times by $5\times$ by implementing CI/CD cross-compilation pipelines using Docker, Jenkins, and CMake.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Embedded Systems Developer}{Sept 2023 -- Present}
+      {UBC Rover}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Led a team of 3 engineers to develop a distributed embedded control system integrating ESP32 (FreeRTOS), STM32, Arduino, and TI LaunchPad MCUs over SPI/I2C and UART.}
+        \resumeItem{Developed Zephyr RTOS firmware on a Teensy 4.1 for stepper-based robotic arm control; led migration to a CAN-FD architecture using Moteus r4.11 controllers and BLDC motors for closed-loop torque control.}
+        \resumeItem{Developed a 16-channel telemetry system on a TI C2000 using ePWM-triggered ADC interrupts to stream peripheral data over SCI/UART; debugged hardware integration using JTAG in Code Composer Studio.}
+        \resumeItem{Automated firmware validation using GitHub Actions CI and Catch2 unit testing to improve regression coverage.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Undergraduate Research Assistant}{May 2026 -- Present}
+      {University of British Columbia --- Supervisor: Dr. Lutz Lampe}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Simulating piezoelectric energy harvesting interface circuits in Simulink/Simscape and LTspice to optimize power extraction; designing power management hardware in KiCad.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{Autonomous Racing (F1Tenth)} $|$ \emph{Python, ROS2, LiDAR, OpenCV, Jetson Nano}}{}
+      \resumeItemListStart
+        \resumeItem{Architected a multi-node ROS2 software stack on a Jetson Nano integrating LiDAR, odometry, and camera sensor data with real-time command arbitration, AEB, and adaptive speed control for autonomous racing.}
+        \resumeItem{Deployed a YOLOv8-nano model via transfer learning for real-time traffic sign recognition under latency constraints.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{OS161 Kernel Development} $|$ \emph{C, GDB, MIPS, Operating Systems}}{}
+      \resumeItemListStart
+      \resumeItem{Developed kernel-level support for system calls (fork, execv, file I/O) and engineered synchronization primitives (locks, condition variables) to handle concurrency and race conditions.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Multimodal AI Messenger} $|$ \emph{Node.js, WebSocket, MongoDB, Gemini API}}{}
+      \resumeItemListStart
+        \resumeItem{Built a full-stack messaging platform using Node.js and MongoDB with WebSockets; integrated Google Gemini API for multimodal tasks including image analysis and speech transcription.}
+        \resumeItem{Engineered a multi-turn context pipeline for AI responses and implemented SHA-256 salt-based user authentication.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\end{document}

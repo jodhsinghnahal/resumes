@@ -1,0 +1,162 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} 
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #4} \\
+      \textit{\small#3} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand{\labelitemi}{$\circ$}
+\renewcommand\labelitemii{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Jodh Singh Nahal} \\ \vspace{1pt}
+    \small 778-538-2351 $|$ \href{mailto:nahal.jodhsingh@gmail.com}{\underline{nahal.jodhsingh@gmail.com}} $|$ 
+    \href{https://www.linkedin.com/in/jodhsinghnahal/}{\underline{linkedin.com/in/jodhsinghnahal}} $|$
+    \href{https://github.com/jodhsinghnahal}{\underline{github.com/jodhsinghnahal}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of British Columbia}{Vancouver, BC}
+      {Bachelor of Applied Science in Computer Engineering (3rd Year Completed)}{2022 -- 2028}
+      \resumeItemListStart
+        \resumeItem{\textbf{Awards:} UBC Presidential Scholars Award (\$60,000), Dean’s Honour List.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, Shell (Bash), C/C++, C\#, JavaScript, SQL, HTML/CSS} \\
+     \textbf{Testing \& Tools}{: JIRA, Hardware-in-the-Loop (HIL) Testing, Performance Profiling, Docker, Jenkins, Git, Linux/Unix} \\
+     \textbf{Hardware \& Domains}{: Client/Server Architectures, IP Networking, Firmware, Video Processing, Sensors} \\
+     \textbf{Platforms}{: Raspberry Pi, Linux Servers, STM32, ESP32, Networked Embedded Systems}
+    }}
+ \end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Test \& Embedded Engineering Co-op}{May 2024 -- Aug 2025}
+      {Xantrex}{Burnaby, BC}
+      \resumeItemListStart
+        \resumeItem{Engineered automated Python scripts and Hardware-in-the-Loop (HIL) simulators to create, execute, and maintain 100+ comprehensive verification tests for hardware systems.}
+        \resumeItem{Measured software performance and eliminated system bottlenecks using code profiling, achieving a \textbf{90\% reduction} in CPU usage and a $7\times$ increase in networked device capacity.}
+        \resumeItem{Identified, reported, and tracked hardware/software defects using \textbf{JIRA}, actively verifying defect resolutions and communicating updates across teams.}
+        \resumeItem{Set up and maintained Linux test environments utilizing Docker, Jenkins, and shell scripting to automate CI/CD pipelines, decreasing build and test execution times by $5\times$.}
+        \resumeItem{Developed internal tools to autogenerate C++ object-oriented models from backend SQLite structures, removing manual boilerplate.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Systems Engineer}{Sept 2023 -- Present}
+      {UBC Rover}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Led a team of 3 engineers to develop a distributed embedded control system, bridging microcontrollers (STM32, ESP32) over IP networks (ROS), automated firmware validation using \textbf{GitHub Actions CI} and implemented unit testing with \textbf{Catch2} testing framework.}
+        \resumeItem{Diagnosed and resolved critical hardware-software communication faults across multiple nodes using embedded debugging tools, logic analyzers, and real-time terminal monitoring.}
+        \resumeItem{Validated real-time video processing pipelines in ROS, automatically modulating USB camera framerates based on hardware inputs to optimize network bandwidth consumption.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Undergraduate Research Assistant}{May 2026 -- Present}
+      {University of British Columbia --- Supervisor: Dr. Lutz Lampe}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Simulating and testing complex hardware power models (SSHI) in LTspice and MATLAB to validate energy harvesting subsystems against theoretical mathematical benchmarks.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart          
+      \resumeProjectHeading
+          {\textbf{Autonomous Traffic Sign Recognition (AI Video Analytics)} $|$ \emph{Python, YOLOv8, OpenCV, Linux}}{}
+          \resumeItemListStart
+            \resumeItem{Developed a real-time video analytics software pipeline using YOLOv8 and OpenCV to detect and classify image data from live camera feeds on autonomous hardware.}
+            \resumeItem{Measured and optimized AI inference performance parameters (confidence thresholds, frame processing) to eliminate bottlenecks, ensuring low-latency execution for high-speed tracking.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Multimodal AI Messenger} $|$ \emph{Node.js, JavaScript, WebSockets, Client/Server Architecture}}{}
+          \resumeItemListStart
+            \resumeItem{Architected a scalable client/server messaging platform over IP networks using WebSockets to facilitate the real-time transmission of streaming video, audio, and text data.}
+            \resumeItem{Engineered a secure data processing pipeline featuring SHA256 user authentication and concurrent AI logic to contextually process multi-turn video and audio analysis requests.}
+          \resumeItemListEnd
+      % \resumeProjectHeading
+      %     {\textbf{BlindVision (Full-Stack IoT)} $|$ \emph{Python, Flask, HTML/CSS, Server Deployment}}{}
+      %     \resumeItemListStart
+      %       \resumeItem{Developed and documented a cross-platform client/server application providing real-time AI audio descriptions of surroundings for visually impaired users.}
+      %       \resumeItem{Configured server-side message handling infrastructure on Linux to ingest and parse continuous JSON requests, validating end-to-end network communications and system reliability.}
+      %     \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}

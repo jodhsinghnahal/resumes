@@ -1,0 +1,154 @@
+% 1 page resume – tailored for Shell Canada Production Excellence Engineering Intern
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #4} \\
+      \textit{\small#3} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand{\labelitemi}{$\circ$}
+\renewcommand\labelitemii{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Jodh Singh Nahal} \\ \vspace{1pt}
+    \small 778-538-2351 $|$
+    \href{mailto:nahal.jodhsingh@gmail.com}{\underline{nahal.jodhsingh@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/jodhsinghnahal/}{\underline{linkedin.com/in/jodhsinghnahal}} $|$
+    \href{https://github.com/jodhsinghnahal}{\underline{github.com/jodhsinghnahal}}
+\end{center}
+
+\section{Education}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {University of British Columbia}{Expected May 2028}
+      {Bachelor of Applied Science in Computer Engineering}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Presidential Scholars Award (\$60,000), Dean's Honour List, available 4, 8, or 12 months (Sept 2026), CGPA: 84.7\%.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+     \textbf{Data Analysis \& Reporting}{: Python, SQL, SQLite, MATLAB, Excel/Access } \\
+     \textbf{Programming}{: Python, C/C++, Bash, JavaScript, SQL} \\
+     \textbf{Tools \& DevOps}{: Git, Docker, Jenkins, GitHub Actions CI/CD, Linux/Unix, Jira, Confluence, PlantUML, Sphinx} \\
+     \textbf{Engineering Software}{: MATLAB Simulink/Simscape, LTspice, KiCad}
+}}
+\end{itemize}
+
+\section{Experience}
+\resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Test / Embedded Development Co-op}{May 2024 -- Aug 2025}
+      {Xantrex}{Burnaby, BC}
+      \resumeItemListStart
+        \resumeItem{Developed Python automation scripts to extract, validate, and transform data from SQLite and Microsoft Access/Excel sources, generating structured reports and eliminating manual reconciliation workflows across engineering teams.}
+        \resumeItem{Designed and maintained Hardware-in-the-Loop test systems, collecting and analyzing performance data across 100+ test cases to identify variance trends, flag anomalies, and validate system behaviour against expected baselines.}
+        \resumeItem{Built CI/CD pipelines using Docker and Jenkins on Linux, reducing build times by $5\times$; tracked issues and performance improvements via Jira and Confluence, maintaining detailed documentation throughout.}
+        \resumeItem{Collaborated with cross-functional teams spanning firmware, hardware, and product management to gather requirements, communicate findings, and present field release summaries to engineers and Product Managers.}
+        \resumeItem{Tested and validated AC/DC power electronics (inverters, chargers, batteries) using lab instrumentation; analyzed performance data and documented results for regulatory and internal reporting purposes.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Undergraduate Research Assistant}{May 2026 -- Present}
+      {University of British Columbia --- Supervisor: Dr. Lutz Lampe}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Designed and conducted controlled experiments to characterize energy harvesting circuit performance in MATLAB Simulink/Simscape and LTspice; systematically varied process parameters, collected data, and validated results against theoretical models.}
+        \resumeItem{Produced detailed engineering documentation and presented experimental findings and progress reports to the research group on a regular basis.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Embedded Systems Developer}{Sept 2023 -- Present}
+      {UBC Rover}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Led a team of 3 engineers to integrate a distributed embedded control system; coordinated across mechanical, electrical, and software sub-teams and maintained structured documentation and testing records throughout development.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{Behaviour Cloning for Robotic Control} $|$ \emph{PyTorch, MuJoCo, NumPy, Python}}{}
+      \resumeItemListStart
+        \resumeItem{Built an end-to-end data collection, training, and evaluation pipeline to analyze robotic performance; developed a custom loss function after identifying systematic variance in prediction error, improving model accuracy through iterative quantitative analysis.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Multimodal AI Messenger} $|$ \emph{Node.js, Express, MongoDB, REST, SQL}}{}
+      \resumeItemListStart
+        \resumeItem{Designed and deployed a full-stack platform with a REST API backend, MongoDB and SQL data persistence, and real-time data streaming; implemented structured data pipelines for message storage, retrieval, and AI-assisted analysis.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Autonomous Traffic Sign Recognition} $|$ \emph{Python, YOLOv8, ROS, OpenCV}}{}
+      \resumeItemListStart
+        \resumeItem{Curated and analyzed a 1,500+ image dataset, applied transfer learning to optimize model performance, and integrated inference output into a control system — measuring and reporting on detection accuracy and real-time reliability.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\end{document}

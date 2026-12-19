@@ -1,0 +1,160 @@
+% 1 page resume - Geotab Vehicle Systems Engineering Intern
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.65in}
+\addtolength{\textheight}{1.3in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{{#1 \vspace{-2pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #4} \\
+      \textit{\small#3} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand{\labelitemi}{$\circ$}
+\renewcommand\labelitemii{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Jodh Singh Nahal} \\ \vspace{1pt}
+    \small 778-538-2351 $|$
+    \href{mailto:nahal.jodhsingh@gmail.com}{\underline{nahal.jodhsingh@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/jodhsinghnahal/}{\underline{linkedin.com/in/jodhsinghnahal}} $|$
+    \href{https://github.com/jodhsinghnahal}{\underline{github.com/jodhsinghnahal}}
+\end{center}
+
+\section{Education}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {University of British Columbia}{Expected May 2028}
+      {Bachelor of Applied Science in Computer Engineering}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Presidential Scholars Award (\$60,000), Dean's Honour List, available 8 months, CGPA: 84.7\%. Valid driver's license.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+     \textbf{Languages}{: C/C++, Python, Java, SQL, Bash, MATLAB \& Simulink} \\
+     \textbf{Embedded}{: CAN/CAN-FD, RV-C, NMEA 2000, UART, SPI, I2C, Bluetooth, PCAN-USB, Logic Analyzers, Oscilloscopes} \\
+     \textbf{Tools}{: Linux, Git, Docker, Jenkins, GDB, SQLite, GitHub Actions CI, Jira, Confluence}
+}}
+\end{itemize}
+
+\section{Experience}
+\resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Test / Embedded Development Co-op}{May 2024 -- Aug 2025}
+      {Xantrex}{Burnaby, BC}
+      \resumeItemListStart
+        \resumeItem{Executed system-level regression testing and troubleshoted CAN/BLE faults on inverters and chargers using lab equipment, including oscilloscopes, multimeters, logic analyzers, PCAN-USB adapters, and BLE sniffer tools.}
+        \resumeItem{Developed a large scale multi-threaded, non-blocking C++ firmware codebase for a Raspberry Pi gateway to parse RV-C CAN frames from STM32-based devices and publish structured messages over MQTT, replacing $\sim$60k-line legacy Python code. }
+        \resumeItem {Developed Python scripts to autogenerate scalable C++ object oriented code from SQLite data, eliminating manual boilerplate coding.}
+        \resumeItem{Achieved $7\times$ increase in device capacity, 90\% reduction in CPU usage, and $\sim$2\,s lower latency by migrating to the C++ architecture; leveraged code profiling to eliminate bottlenecks.}
+        \resumeItem{Extended firmware support to include NMEA 2000 and a proprietary UART battery communication protocol.}
+        \resumeItem{Developed Hardware-in-the-Loop (HIL) CAN and UART simulators to execute 100+ verification tests, validating edge cases and stress-testing gateway performance. }
+        \resumeItem{Reduced build times by $5\times$ for the RPi Gateway by implementing a CI/CD pipeline using VM cross-compilation for Debian packages via Bitbucket, CMake, Docker, and Jenkins; led code reviews and managed issues in Jira.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Embedded Systems Developer}{Sept 2023 -- Present}
+      {UBC Rover}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Led a team of 3 engineers to develop a distributed embedded control system integrating ESP32 (FreeRTOS), STM32, Arduino, and TI LaunchPad MCUs over SPI/I2C and UART.}
+        \resumeItem{Automated firmware validation using GitHub Actions CI and unit testing with Catch2 testing framework.}
+        \resumeItem{Developed a 16-channel telemetry system on a TI C2000 using ePWM-triggered ADC interrupts, streaming peripheral data over UART, utilizing JTAG debugging in CCSTUDIO to resolve timing and technical problems.}
+        \resumeItem{Developed Zephyr RTOS firmware on a Teensy 4.1 for stepper-based control of a 6-axis robotic arm; migrated to a CAN-FD architecture with Moteus controllers and BLDC motors.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Undergraduate Research Assistant}{May 2026 -- Present}
+      {University of British Columbia --- Supervisor: Dr. Lutz Lampe}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Researching piezoelectric energy harvesting topologies in MATLAB/Simulink and LTspice; designing KiCAD power-management hardware.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{ARM64 Security Exploitation} $|$ \emph{ARM64 Assembly, GDB, objdump, Reverse Engineering}}{}
+      \resumeItemListStart
+        \resumeItem{Reverse-engineered compiled ARM64 binaries using objdump, readelf, and GDB to identify memory vulnerabilities; hijacked return addresses via buffer overflows and engineered ROP chains to bypass NX stack protections.}
+      \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{OnlyVim} $|$ \emph{Linux, Python, D-Bus, RPC}}{}
+          \resumeItemListStart
+            \resumeItem{Developing a Linux daemon to enable Neovim keybindings globally across all OS textboxes via keyboard remapping.}
+          \resumeItemListEnd
+
+
+    \resumeProjectHeading
+      {\textbf{Multimodal AI Messenger} $|$ \emph{Node.js, WebSocket, MongoDB, Gemini API}}{}
+      \resumeItemListStart
+        \resumeItem{Built a full-stack messaging platform with WebSocket real-time communication and MongoDB persistence; integrated Google Gemini API for image analysis and speech transcription with multi-turn context and SHA-256 authentication.}
+      \resumeItemListEnd
+
+    % \resumeProjectHeading
+    %   {\textbf{Behaviour Cloning for Robotic Control} $|$ \emph{PyTorch, MuJoCo, NumPy, dm\_control}}{}
+    %   \resumeItemListStart
+    %     \resumeItem{Built an end-to-end ML data pipeline to collect, filter, and structure human-interaction datasets; trained a DNN in PyTorch to predict joint torques in a physics simulation, improving precision via a custom distance-weighted loss --- reflecting the data-collection and automated analysis work central to vehicle systems engineering.}
+    %   \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\end{document}

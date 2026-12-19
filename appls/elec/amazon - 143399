@@ -1,0 +1,136 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym} \usepackage[empty]{fullpage} \usepackage{titlesec}
+\usepackage{marvosym} \usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim} \usepackage{enumitem} \usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr} \usepackage[english]{babel} \usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy} \fancyhf{} \fancyfoot{}
+\renewcommand{\headrulewidth}{0pt} \renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in} \addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in} \addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom \raggedright \setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+\vspace{-4pt}\scshape\raggedright\large }{}{0em}{}[\color{black}\titlerule
+\vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+\item\small{ {#1 \vspace{-2pt}} } }
+
+\newcommand{\resumeSubheading}[4]{ \vspace{-2pt}\item
+\begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r} \textbf{#1} &
+\textit{\small #4} \\ \textit{\small#3} & \textit{\small #2} \\
+\end{tabular*}\vspace{-7pt} }
+
+\newcommand{\resumeProjectHeading}[2]{ \item
+\begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r} \small#1 & #2 \\
+\end{tabular*}\vspace{-7pt} }
+
+\renewcommand{\labelitemi}{\circ} \renewcommand\labelitemii{\circ}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+\textbf{\Huge \scshape Jodh Singh Nahal} \\ \vspace{1pt}
+\small 778-538-2351 |
+\href{mailto:nahal.jodhsingh@gmail.com}{\underline{nahal.jodhsingh@gmail.com}} |
+\href{https://www.linkedin.com/in/jodhsinghnahal/}{\underline{linkedin.com/in/jodhsinghnahal}} |
+\href{https://github.com/jodhsinghnahal}{\underline{github.com/jodhsinghnahal}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {University of British Columbia}{Vancouver, BC}
+    {Bachelor of Applied Science in Computer Engineering}{2022 -- 2027}
+    \resumeItemListStart
+      \resumeItem{\textbf{Awards:} UBC Presidential Scholars Award (\$60,000), BC Young Innovator Scholarship (\$4,500), BC Science Fair Provincial Scholarship (\$2,000), Dean's Honour List.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Languages}{: C/C++, Python, Shell, ARM Assembly, Verilog, SystemVerilog, Java, SQL, JavaScript} \\
+    \textbf{Hardware \& Protocols}{: CAN-FD, RV-C, NMEA 2000, I2C, SPI, UART, Modbus, MQTT, Bluetooth} \\
+    \textbf{Tools}{: Linux, RTOS, MATLAB \& Simulink, ModelSim, Quartus, ROS, Docker, Jenkins, Jira} \\
+    \textbf{Platforms}{: STM32, ESP32, Teensy, Raspberry Pi, TI Launchpad, DE1-SoC FPGA, Moteus}
+  }}
+\end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Undergraduate Research Assistant}{May. 2026 -- Present}
+    {University of British Columbia --- Supervisor: Dr. Lutz Lampe}{Vancouver, BC}
+\resumeItemListStart
+      \resumeItem{Optimizing power extraction of piezoelectric energy harvesting interface circuits (SEH, SSHI, SECE) by simulating in LTspice and MATLAB Simulink.}
+      % \resumeItem{Analyzing hardware-software co-design constraints for underwater wireless power transfer systems.}
+    \resumeItemListEnd
+    
+  \resumeSubheading
+    {Embedded Software Engineering Co-op}{May 2024 -- Aug. 2025}
+    {Xantrex}{Burnaby, BC}
+\resumeItemListStart
+      \resumeItem{Engineered a high-performance multi-threaded C++ gateway on Raspberry Pi to replace a legacy 60k-line Python codebase, optimizing data throughput from STM32-based power systems.}
+      \resumeItem{Achieved a $7\times$ increase in device capacity and a 90\% reduction in CPU usage; utilized GDB and Valgrind profiling to minimize latency by $\sim$2s.}
+      \resumeItem{Developed Python scripts to autogenerate scalable object-oriented C++ code from SQLite data, eliminating manual boilerplate and accelerating feature delivery.}
+      \resumeItem{Developed HIL (Hardware-in-the-Loop) simulators for CAN-FD and UART to stress-test firmware against edge-case communication faults and race conditions.}
+        \resumeItem{Reduced build times by $5\times$ by implementing a CI/CD pipeline using VM cross-compilation for Debian packages via Linux/Unix environments, CMake, Docker, and Jenkins.}
+    \resumeItemListEnd
+    
+  \resumeSubheading
+    {Embedded Systems \& Firmware Developer}{Sept. 2023 -- Present}
+    {UBC Rover}{Vancouver, BC}
+\resumeItemListStart
+        \resumeItem{Led a team of 3 engineers to develop a distributed embedded control system integrating ESP32 (FreeRTOS), STM32, Arduino, and TI LaunchPad MCUs over SPI/I2C, troubleshooting hardware-software interfaces.}
+        \resumeItem{Developed a 16-channel telemetry system on a TI C2000 using ePWM-triggered ADC interrupts, streaming peripheral data over UART, utilizing JTAG debugging in CCSTUDIO.}
+        \resumeItem{Developed Zephyr RTOS firmware on a Teensy 4.1 for stepper-based control of a 6-axis robotic arm; migrated to a CAN-FD architecture using Moteus r4.11 controllers and BLDC motors for closed-loop torque control and higher bandwidth.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+        \resumeProjectHeading
+          {\textbf{ARC4 Hardware Decryption} $|$ \emph{SystemVerilog, ModelSim, FPGA, Quartus}}{}
+          \resumeItemListStart
+            \resumeItem{Designed a complete ARC4 stream cipher decryption circuit in SystemVerilog, implementing Key Scheduling (KSA) and Pseudo-Random Generation (PRGA) via hardware state machines.}
+            \resumeItem{Implemented a parallelized architecture with 8 decryption cores and managed read/writes to on-chip memory, writing testbenches utilizing .memh files to ensure robust design verification.}
+          \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{BlindVision} $|$ \emph{Flask, YOLOv8, OpenCV, Gemini API}}{}
+    \resumeItemListStart
+      \resumeItem{Built a full-stack IoT web app for the visually impaired providing real-time audio descriptions via multimodal AI; Python Flask/SQLite backend with JavaScript frontend, deployed on PythonAnywhere.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{Simple RISC Machine} $|$ \emph{Verilog, ModelSim, FPGA, Quartus}}{}
+    \resumeItemListStart
+      \resumeItem{Designed a RISC CPU in Verilog (ALU, register file, RAM, FSM, program counter) executing a reduced ARM instruction set; verified on ModelSim and validated on a DE1-SoC FPGA.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\end{document}

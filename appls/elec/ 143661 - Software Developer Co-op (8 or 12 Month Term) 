@@ -1,0 +1,149 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #4} \\
+      \textit{\small#3} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand{\labelitemi}{$\circ$}
+\renewcommand\labelitemii{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Jodh Singh Nahal} \\ \vspace{1pt}
+    \small 778-538-2351 $|$
+    \href{mailto:nahal.jodhsingh@gmail.com}{\underline{nahal.jodhsingh@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/jodhsinghnahal/}{\underline{linkedin.com/in/jodhsinghnahal}} $|$
+    \href{https://github.com/jodhsinghnahal}{\underline{github.com/jodhsinghnahal}}
+\end{center}
+
+\section{Education}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {University of British Columbia}{Expected May 2028}
+      {Bachelor of Applied Science in Computer Engineering}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{UBC Presidential Scholars Award recipient (\$60,000), Dean's Honour List, CGPA: 84.7\%.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+     \textbf{Languages}{: C/C++, Python, JavaScript, SQL, SystemVerilog, ARM Assembly, Bash, HTML/CSS} \\
+     \textbf{Software \& Networking}{: Linux (Ubuntu), SocketCAN, TCP/IP, ROS2, Node.js, REST APIs, MQTT} \\
+     \textbf{Embedded Systems}{: RTOS (Zephyr, FreeRTOS), ARM Cortex-M, CAN-FD, SPI, I2C, UART} \\
+     \textbf{Tools \& DevOps}{: Docker, Jenkins, Git, Jira, GDB, CMake, CI/CD Pipelines, Catch2, PyTorch}
+}}
+\end{itemize}
+
+\section{Experience}
+\resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Test / Embedded Development Co-op}{May 2024 -- Aug 2025}
+      {Xantrex}{Burnaby, BC}
+      \resumeItemListStart
+        \resumeItem{Engineered an object-oriented, multi-threaded C++ architecture on Linux-based gateways to parse RV-C CAN frames, achieving a 7x increase in device capacity and 90\% reduction in CPU usage.}
+        \resumeItem{Reduced system latency by 2 seconds by migrating legacy Python implementations to high-performance C++ networking stacks.}
+        \resumeItem{Architected Python scripts to autogenerate C++ code from SQLite and Excel datasets, streamlining the development lifecycle and removing manual boilerplate.}
+        \resumeItem{Improved deployment efficiency by implementing CI/CD cross-compilation pipelines using Docker and Jenkins in a Linux environment.}
+        \resumeItem{Collaborated in an Agile SCRUM environment, conducting code reviews and troubleshooting complex CAN/Bluetooth communication faults using logic analyzers and sniffers.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Embedded Systems Developer}{Sept 2023 -- Present}
+      {UBC Rover}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Led a team of 3 engineers to build a distributed control system using ESP32 and STM32, implementing real-time data streaming over UART/CAN-FD interfaces.}
+        \resumeItem{Developed a ROS-to-hardware bridge using SocketCAN on an Intel NUC to facilitate high-bandwidth telemetry between embedded controllers and high-level perception nodes.}
+        \resumeItem{Automated firmware validation through GitHub Actions CI and Catch2 unit testing to ensure software reliability across distributed subsystems.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{Multimodal AI Messenger} $|$ \emph{Node.js, Express, WebSocket, MongoDB, Gemini API}}{}
+      \resumeItemListStart
+        \resumeItem{Built a full-stack messaging platform featuring real-time updates via WebSockets and secure SHA256 salt-based user authentication.}
+        \resumeItem{Integrated Google Gemini API for automated image analysis and speech-to-text transcription within the messaging pipeline.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{OS161 Kernel Development} $|$ \emph{C, GDB, MIPS, Operating Systems}}{}
+      \resumeItemListStart
+        \resumeItem{Implemented core kernel subsystems including virtual memory, TLB fault handling, and demand paging to ensure robust process isolation.}
+        \resumeItem{Designed and debugged synchronization primitives to manage concurrency in a large-scale C codebase using GDB.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{OnlyVim} $|$ \emph{Python, Linux, D-Bus, RPC}}{}
+      \resumeItemListStart
+        \resumeItem{Developing a Linux daemon for system-wide text editing using D-Bus IPC mechanisms and low-latency event handling to map Neovim keybindings globally.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\end{document}

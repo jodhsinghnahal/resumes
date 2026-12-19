@@ -1,0 +1,162 @@
+% 1 page resume – tailored for General Dynamics Mission Systems Canada Co-op
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #4} \\
+      \textit{\small#3} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand{\labelitemi}{$\circ$}
+\renewcommand\labelitemii{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Jodh Singh Nahal} \\ \vspace{1pt}
+    \small 778-538-2351 $|$
+    \href{mailto:nahal.jodhsingh@gmail.com}{\underline{nahal.jodhsingh@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/jodhsinghnahal/}{\underline{linkedin.com/in/jodhsinghnahal}} $|$
+    \href{https://github.com/jodhsinghnahal}{\underline{github.com/jodhsinghnahal}}
+\end{center}
+
+\section{Education}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {University of British Columbia}{Expected May 2028}
+      {Bachelor of Applied Science in Computer Engineering}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{UBC Presidential Scholars Award (\$60,000), Dean's Honour List, available 4, 8, or 12 months, CGPA: 84.7\%.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+     \textbf{Languages}{: C/C++, Python, Bash, JavaScript, SQL, ARM Assembly} \\
+     \textbf{DevOps \& Infrastructure}{: Docker, Jenkins, GitHub Actions CI/CD, Linux/Unix (Ubuntu), CMake, Git} \\
+     % \textbf{Scripting \& Automation}{: Python automation, Bash scripting, code generation from SQLite/Access/Excel data} \\
+     \textbf{Web \& Services}{: Node.js, Express, REST APIs, WebSocket, MongoDB, Flask, HTML/CSS} \\
+     \textbf{Tools}{: Jira, Confluence, GDB, PlantUML, Sphinx, Logic Analyzers, Oscilloscopes}
+}}
+\end{itemize}
+
+\section{Experience}
+\resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Test / Embedded Development Co-op}{May 2024 -- Aug 2025}
+      {Xantrex}{Burnaby, BC}
+      \resumeItemListStart
+        \resumeItem{Reduced build times by $5\times$ by designing and deploying CI/CD cross-compilation pipelines using Docker, Jenkins, and CMake across Linux/Unix environments, improving deployment reliability and developer experience.}
+        \resumeItem{Developed Python automation scripts to generate scalable C++ code from SQLite and Microsoft Access/Excel data sources, eliminating manual boilerplate and reducing configuration errors across embedded subsystems.}
+        \resumeItem{Migrated gateway firmware from a $\sim$60k-line Python implementation to a multi-threaded C++ architecture on Linux-based Raspberry Pi devices, achieving a $7\times$ device capacity increase and 90\% CPU reduction.}
+        \resumeItem{Wrote Bash and Python scripts to automate HIL test execution, environment provisioning, and regression workflows across 100+ verification test cases for embedded CAN and UART gateway systems.}
+        \resumeItem{Tracked, reported, and resolved defects and process improvements via Jira and Confluence; created system documentation using PlantUML and Sphinx and presented field releases to the team and Product Managers.}
+        \resumeItem{Conducted code reviews and contributed to process improvements, actively raising questions on architecture decisions and proposing optimizations identified through profiling and testing.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Embedded Systems Developer}{Sept 2023 -- Present}
+      {UBC Rover}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Automated firmware validation using GitHub Actions CI and Catch2 unit testing across distributed embedded subsystems, improving regression coverage and build reliability prior to hardware deployment.}
+        \resumeItem{Built a ROS--Arduino pipeline using rosserial, OpenCV, and Python nodes to dynamically stream and modulate USB camera data from peripheral sensor readings.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Undergraduate Research Assistant}{May 2026 -- Present}
+      {University of British Columbia --- Supervisor: Dr. Lutz Lampe}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Simulated and verified energy harvesting interface circuits in MATLAB Simulink/Simscape and LTspice; validated output waveforms against theoretical models and documented findings for research review.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{Multimodal AI Messenger} $|$ \emph{Node.js, Express, REST, WebSocket, MongoDB, JavaScript}}{}
+      \resumeItemListStart
+        \resumeItem{Built a full-stack real-time messaging platform with REST microservices, WebSocket-driven updates, and MongoDB persistence; integrated Google Gemini API for multimodal AI features and implemented SHA256 salt-based authentication.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{OnlyVim} $|$ \emph{Python, Bash, Linux, D-Bus, RPC}}{}
+      \resumeItemListStart
+        \resumeItem{Developing a Linux daemon enabling system-wide Neovim keybindings via keyboard remapping, D-Bus IPC, and RPC interfaces; designed low-latency event handling for cross-application integration.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{OS161 Kernel Development} $|$ \emph{C, GDB, MIPS, Operating Systems}}{}
+      \resumeItemListStart
+        \resumeItem{Implemented virtual memory subsystems (TLB fault handling, demand paging, process isolation) and synchronization primitives in a teaching OS kernel; debugged concurrency and memory-management defects using GDB.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{BlindVision} $|$ \emph{Python, Flask, YOLOv8, OpenCV, SQLite, JavaScript}}{}
+      \resumeItemListStart
+        \resumeItem{Developed a full-stack IoT web app with a Python Flask/SQLite backend and JavaScript frontend providing real-time AI-powered audio descriptions; deployed and maintained on PythonAnywhere.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\end{document}

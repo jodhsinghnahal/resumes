@@ -1,0 +1,151 @@
+% Tailored resume for Ciena - Coherent Modem Transmission Electro-Optic R&D Co-op (2026)
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #4} \\
+      \textit{\small#3} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand{\labelitemi}{$\circ$}
+\renewcommand\labelitemii{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Jodh Singh Nahal} \\ \vspace{1pt}
+    \small 778-538-2351 $|$
+    \href{mailto:nahal.jodhsingh@gmail.com}{\underline{nahal.jodhsingh@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/jodhsinghnahal/}{\underline{linkedin.com/in/jodhsinghnahal}} $|$
+    \href{https://github.com/jodhsinghnahal}{\underline{github.com/jodhsinghnahal}}
+\end{center}
+
+\section{Education}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {University of British Columbia}{Expected May 2028}
+      {Bachelor of Applied Science in Computer Engineering}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Presidential Scholars Award (\$60,000), Dean's Honour List, available 8 or 12 months, CGPA: 84.7\%.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+     \textbf{Languages}{: MATLAB \& Simulink, Python, C/C++, Bash, SQL, ARM Assembly} \\
+     \textbf{Test \& Measurement}{: Oscilloscopes, logic analyzers, power supplies, electronic loads, multimeters, PCAN-USB} \\
+     \textbf{Tools}{: Git, Docker, Jenkins, CMake, GDB, Jira, Confluence, JTAG, LTspice, KiCAD}
+}}
+\end{itemize}
+
+\section{Experience}
+\resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Test / Embedded Development Co-op}{May 2024 -- Aug 2025}
+      {Xantrex}{Burnaby, BC}
+      \resumeItemListStart
+        \resumeItem{Developed Python Hardware-in-the-Loop (HIL) CAN and UART simulators to automate 100+ hardware verification tests for embedded power electronics platforms, capturing real-time device behavior under edge-case and stress conditions.}
+        \resumeItem{Validated AC/DC power electronics devices (inverters, batteries, and chargers) using lab equipment including power supplies, electronic loads, oscilloscopes, and multimeters.}
+        \resumeItem{Troubleshot CAN and BLE communication faults using oscilloscopes, logic analyzers, and PCAN-USB adapters; documented root causes and reported findings via Jira and Confluence.}
+        \resumeItem{Designed and implemented a multi-threaded C++ firmware architecture on embedded Linux, achieving $7\times$ increase in device capacity and 90\% CPU reduction versus the prior implementation.}
+        \resumeItem{Developed Python scripts to autogenerate scalable C++ firmware modules from SQLite data, eliminating manual boilerplate and accelerating software deployment across product lines.}
+        \resumeItem{Reduced build times by $5\times$ by implementing CI/CD cross-compilation pipelines using Docker, Jenkins, and CMake; created technical documentation with PlantUML and Sphinx.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Undergraduate Research Assistant}{May 2026 -- Present}
+      {University of British Columbia --- Supervisor: Dr. Lutz Lampe}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Simulating and analyzing piezoelectric energy harvesting interface circuits (SEH, SSHI, SECE) in LTspice and Simulink/Simscape; verifying simulated voltage waveforms against theoretical mathematical models.}
+        \resumeItem{Designing embedded power-management hardware in KiCad integrating AC--DC rectifiers, boost converters, and switching circuitry for battery-less platforms.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Embedded Systems Developer}{Sept 2023 -- Present}
+      {UBC Rover}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Led a team of 3 engineers to develop a distributed embedded control system integrating ESP32 (FreeRTOS), STM32, Arduino, and TI LaunchPad MCUs over SPI/I2C and UART.}
+        \resumeItem{Developed a 16-channel telemetry system on a TI C2000 using ePWM-triggered ADC interrupts to stream sensor data over SCI/UART; debugged hardware integration using JTAG in Code Composer Studio.}
+        \resumeItem{Automated firmware regression testing using GitHub Actions CI and Catch2 unit tests.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{Adversarial Robustness Evaluation} $|$ \emph{PyTorch, NumPy, CIFAR-10, VGG-16}}{}
+      \resumeItemListStart
+        \resumeItem{Built a modular FGSM and PGD adversarial attack framework in PyTorch; ran systematic performance analysis across perturbation levels to characterize Attack Success Rate and per-class accuracy degradation.}
+        \resumeItem{Authored data visualization and comparative analysis tools to communicate experimental results across perturbation conditions.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{ARC4 Hardware Decryption} $|$ \emph{SystemVerilog, FPGA, Quartus, ModelSim}}{}
+      \resumeItemListStart
+        \resumeItem{Designed a parallelized 8-core ARC4 stream cipher engine in SystemVerilog on a DE1-SoC FPGA; developed verification testbenches using waveform analysis and \texttt{.memh} memory initialization to validate RTL timing behavior.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\end{document}
